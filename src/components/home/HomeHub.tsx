@@ -1047,8 +1047,8 @@ export const HomeHub: React.FC<{ data: HomeData }> = ({ data: built }) => {
         >
           <PromptBar prompts={prompts} rule={false} />
           <span className="text-[12px] text-lc-slate max-md:hidden">
-            Unofficial, renamed copy. Based on{" "}
-            <a href={UPSTREAM_SITE_URL} target="_blank" rel="noopener" className="underline">LibreCorsa</a> by Alp Yalay and contributors (
+            A port of{" "}
+            <a href={UPSTREAM_SITE_URL} target="_blank" rel="noopener" className="underline">LibreCorsa</a> by Alp Yalay and contributors, with credit (
             <a href={UPSTREAM_URL} target="_blank" rel="noopener" className="underline">source</a>, AGPL-3.0-or-later).
           </span>
           {/* SignPath Foundation's terms want the words "Code signing policy" on the home page. The arrows and the pad
