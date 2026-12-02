@@ -1,10 +1,10 @@
 # Apex GP Sim
 
-**An unofficial, renamed copy of [LibreCorsa](https://librecorsa.org) running as a static GitHub Pages site.**
+**A port of [LibreCorsa](https://librecorsa.org), the open-source browser racing simulator, running as a static GitHub Pages site.**
 
 Live: https://plzgimmeaname.github.io/apex-gp-sim/
 
-This is a fork of [librecorsa/librecorsa](https://github.com/librecorsa/librecorsa) by **Alp Yalay** and its contributors. All of the simulator, its 500 Hz physics, tyre model, AI, rules and interface, is their work. Nothing here is the official game: it is renamed, with its own logo, as LibreCorsa's [trademark policy](TRADEMARK.md) asks of forks. For the real thing, play at **[librecorsa.org](https://librecorsa.org)**.
+This is a fork of [librecorsa/librecorsa](https://github.com/librecorsa/librecorsa) by **Alp Yalay** and its contributors. All of the simulator, its 500 Hz physics, tyre model, AI, rules and interface, is their work. This port is not the official site: it carries its own name and logo, as LibreCorsa's [trademark policy](TRADEMARK.md) asks of forks. For the real thing, play at **[librecorsa.org](https://librecorsa.org)**.
 
 ## What is and isn't different
 

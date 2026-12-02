@@ -2,9 +2,9 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://plzgimmeaname.github.io/apex-gp-sim").replace(/\/+$/, "");
 
 export const SITE_NAME = "Apex GP Sim";
-export const SITE_TITLE = "Apex GP Sim: a free racing simulator in your browser (based on LibreCorsa)";
+export const SITE_TITLE = "Apex GP Sim: a port of the LibreCorsa racing simulator";
 export const SITE_DESCRIPTION =
-  "An unofficial, renamed copy of the open-source LibreCorsa racing simulator: 500 Hz physics, the LC26 open-wheeler, AI races and a free circuit. Based on LibreCorsa by Alp Yalay and contributors.";
+  "A port of the open-source LibreCorsa racing simulator by Alp Yalay and contributors: 500 Hz physics, the LC26 open-wheeler, AI races and a free circuit. Ported with credit; not the official site.";
 export const REPO_URL = "https://github.com/plzgimmeaname/apex-gp-sim";
 /** The project this is based on: credit and licences (AGPL-3.0-or-later; see CREDITS.md and TRADEMARK.md) */
 export const UPSTREAM_URL = "https://github.com/librecorsa/librecorsa";

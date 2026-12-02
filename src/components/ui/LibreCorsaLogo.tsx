@@ -3,7 +3,7 @@ import React from "react";
 /** The Apex GP Sim logo: an original mark (a chevron over a racing line) and a wordmark. Replaces LibreCorsa's logo, which
  *  its trademark policy keeps for the official site (TRADEMARK.md). Same props as before so every screen keeps working. */
 export type LogoTone = "on-dark" | "on-light" | "mono";
-export const LOGO_TAGLINE = "Based on LibreCorsa";
+export const LOGO_TAGLINE = "A port of LibreCorsa";
 
 export interface LibreCorsaLogoProps {
   variant?: "full" | "compact" | "mark";
