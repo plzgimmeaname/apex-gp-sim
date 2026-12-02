@@ -46,7 +46,7 @@ const dirKind = (d: string) => (/counter|anti/i.test(d) ? "anticlockwise" : /clo
 const hasQuality = (v: CircuitVenue, q: CircuitQuality) => v.layouts.some((l) => l.quality === q);
 const isOriginal = (v: CircuitVenue) => hasQuality(v, "original");
 const placeOf = (city: string, country: string) => (city && city !== country ? `${city}, ${country}` : country);
-/** A–Z, with LibreCorsa's own circuits first */
+/** A–Z, with Apex GP Sim's own circuits first */
 const byModder = (a: string, b: string) => Number(b === LIBRECORSA_MODDER) - Number(a === LIBRECORSA_MODDER) || a.localeCompare(b);
 
 /** Card picture: the layout's real outline once it is loaded (cards load theirs as they scroll near the view) */

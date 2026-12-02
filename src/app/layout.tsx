@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   creator: "KhazP",
   category: "games",
   // The patch notes as RSS (src/app/feed.xml): pages with their own alternates leave it to the home page
-  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "LibreCorsa: What's new" }] } },
+  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "Apex GP Sim: What's new" }] } },
   robots: {
     index: true,
     follow: true,
@@ -106,7 +106,7 @@ export const viewport: Viewport = {
 };
 
 // schema.org description for search results: the site (its name in results), the game and who makes them, linked by
-// id. Naming this site and my accounts here is what tells search engines which LibreCorsa site is the game's own
+// id. Naming this site and my accounts here is what tells search engines which Apex GP Sim site is the game's own
 const AUTHOR = {
   "@type": "Person",
   "@id": `${SITE_URL}/#author`,

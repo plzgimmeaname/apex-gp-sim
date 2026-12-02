@@ -1,11 +1,14 @@
 /** Public address of the hosted game, for canonical URLs, the sitemap and share cards */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://librecorsa.org").replace(/\/+$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://plzgimmeaname.github.io/apex-gp-sim").replace(/\/+$/, "");
 
-export const SITE_NAME = "LibreCorsa";
-export const SITE_TITLE = "LibreCorsa: free open-source racing simulator in your browser";
+export const SITE_NAME = "Apex GP Sim";
+export const SITE_TITLE = "Apex GP Sim: a free racing simulator in your browser (based on LibreCorsa)";
 export const SITE_DESCRIPTION =
-  "Free, open-source sim racing in your browser: 500 Hz physics, open-wheelers and a GT3, AI races, multiplayer and wheel force feedback. Nothing to install.";
-export const REPO_URL = "https://github.com/librecorsa/librecorsa";
+  "An unofficial, renamed copy of the open-source LibreCorsa racing simulator: 500 Hz physics, the LC26 open-wheeler, AI races and a free circuit. Based on LibreCorsa by Alp Yalay and contributors.";
+export const REPO_URL = "https://github.com/plzgimmeaname/apex-gp-sim";
+/** The project this is based on: credit and licences (AGPL-3.0-or-later; see CREDITS.md and TRADEMARK.md) */
+export const UPSTREAM_URL = "https://github.com/librecorsa/librecorsa";
+export const UPSTREAM_SITE_URL = "https://librecorsa.org";
 /** Where a rights holder asks for an asset to be credited, corrected or removed */
 export const TAKEDOWN_URL = `${REPO_URL}/issues/new?template=takedown-request.yml`;
 /** Voluntary tips (same as .github/FUNDING.yml); unlocks nothing in the game but the Supporter badge, the assets are non-commercial */

@@ -5,7 +5,7 @@ import { cx } from "@/components/ui/styles";
 import { withBasePath } from "@/lib/base-path";
 
 /*
- * The sites that featured LibreCorsa, as the badges they hand out (their dark versions, in their own colours). Plain
+ * The sites that featured Apex GP Sim, as the badges they hand out (their dark versions, in their own colours). Plain
  * links; the pictures are served from this site, so opening About asks nothing of either site.
  */
 
@@ -49,7 +49,7 @@ export const FeaturedBadges: React.FC<{ className?: string }> = ({ className }) 
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={withBasePath("/press/featured/product-hunt-dark.svg")}
-          alt="LibreCorsa - Free, open-source 500 Hz racing sim in a browser tab | Product Hunt"
+          alt="Apex GP Sim - Free, open-source 500 Hz racing sim in a browser tab | Product Hunt"
           width={250}
           height={54}
           loading="lazy"

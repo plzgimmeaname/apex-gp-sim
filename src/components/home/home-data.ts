@@ -13,7 +13,7 @@ import type { CircuitQuality, CircuitType } from "@/lib/track-registry";
 export interface HomeQualityText {
   /** The badge ("ORIGINAL", "SIM GRADE", "SCAN", "OWN PHYSICS", "SHARED PHYSICS") */
   badge: string;
-  /** The filter option ("LibreCorsa originals", "Own physics") */
+  /** The filter option ("Apex GP Sim originals", "Own physics") */
   filterLabel: string;
   /** What it means, on hover */
   description: string;
@@ -54,7 +54,7 @@ export interface HomeVenue {
   types: string[];
   /** The same kinds as ids, so the page can name them in the player's language (useLocalizedHome) */
   typeIds: CircuitType[];
-  /** Who made its model (its credited author, or LibreCorsa), for the Circuits filters */
+  /** Who made its model (its credited author, or Apex GP Sim), for the Circuits filters */
   modders: string[];
   layouts: HomeLayout[];
   /** Scenic golden-hour still for the Drive tile; null when this copy has none */
@@ -68,7 +68,7 @@ export interface HomeLivery {
   name: string;
   /** Optional team or subtitle */
   detail?: string;
-  /** Optional collection heading (e.g. LibreCorsa, 2026 Grid, Retro) */
+  /** Optional collection heading (e.g. Apex GP Sim, 2026 Grid, Retro) */
   group?: string;
   /** CSS colour or gradient for the swatch pill */
   swatch: string;

@@ -23,7 +23,7 @@
     "unread": "(có cập nhật chưa đọc)",
     "sections": "Các mục",
     "skip": "Chuyển đến nội dung chính",
-    "heading": "LibreCorsa: game mô phỏng đua xe miễn phí, mã nguồn mở ngay trên trình duyệt",
+    "heading": "Apex GP Sim: game mô phỏng đua xe miễn phí, mã nguồn mở ngay trên trình duyệt",
     "drive": "Lái xe",
     "prompts": {
       "move": "Di chuyển",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Ủng hộ",
-      "hint": "Giữ LibreCorsa miễn phí và máy chủ luôn chạy",
-      "label": "Ủng hộ: ủng hộ LibreCorsa và các modder đã làm đường đua và xe"
+      "hint": "Giữ Apex GP Sim miễn phí và máy chủ luôn chạy",
+      "label": "Ủng hộ: ủng hộ Apex GP Sim và các modder đã làm đường đua và xe"
     },
     "whatsNew": {
       "intro": "Ghi chú bản vá và các cập nhật gần đây.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Game mô phỏng đua xe trên trình duyệt miễn phí, mã nguồn mở.",
       "addMod": "Đóng góp bản mod của bạn",
-      "addModText": "Bạn có bản mod xe hoặc đường đua muốn đưa vào LibreCorsa? Hãy gửi email cho tôi tại <mail>{email}</mail> kèm liên kết. Mọi tác giả mod đều được ghi tên trong game.",
+      "addModText": "Bạn có bản mod xe hoặc đường đua muốn đưa vào Apex GP Sim? Hãy gửi email cho tôi tại <mail>{email}</mail> kèm liên kết. Mọi tác giả mod đều được ghi tên trong game.",
       "modders": "Các tác giả mod",
       "moddersText": "Các đường đua và xe là công sức của họ, được sử dụng với sự cho phép. Nếu bạn thích mẫu nào, bạn có thể cảm ơn trực tiếp tác giả.",
       "contributors": "Người đóng góp mã nguồn",

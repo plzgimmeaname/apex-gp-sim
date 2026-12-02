@@ -131,7 +131,7 @@
   },
   {
     "date": "2026-11-15",
-    "title": "Fairer track limits, Straight Mode fixes, smoother phones, and LibreCorsa apps",
+    "title": "Fairer track limits, Straight Mode fixes, smoother phones, and Apex GP Sim apps",
     "items": [
       "Reworked track limits from marked corner images: Norisring's whole street now counts as track up to the corner kerbs, cutting inside the Red Bull Ring's Turn 1 and Remus over the yellow kerbs now invalidates the lap, and Goodwood's limits follow the road edge instead of the grass verges.",
       "Touching a barrier on a hill climb now ends the run, and riding the wall on a circuit deletes the lap, while a brief brush still keeps it.",
@@ -143,7 +143,7 @@
       "Laps now reach the online board even when the first connection check fails: the game keeps trying, says so on the lap card, and posts the lap once the board is back.",
       "Downloaded circuits and cars now stay across updates, the menus say when an update is ready, and Your best laps shows which laps never made the online board and why.",
       "Smoothed the bump outside Remus at the Red Bull Ring, sped up circuit loading with decoding off the main thread, and fixed the loading bar on compressed circuits.",
-      "Released LibreCorsa apps for Android, Windows, macOS and Linux, moved the code to the AGPL-3.0 licence, and published the circuit converters with a porting guide."
+      "Released Apex GP Sim apps for Android, Windows, macOS and Linux, moved the code to the AGPL-3.0 licence, and published the circuit converters with a porting guide."
     ],
     "commits": 151,
     "lastSha": "e0f1d44e51d42673c23aaadb196f9d8d302f232c"
@@ -189,7 +189,7 @@
     "date": "2026-11-11",
     "title": "Home hub launch, Istanbul Park, and full LC26 clean-room architecture",
     "items": [
-      "Launched the LibreCorsa home hub at the root URL with circuit lap maps, car cards, and Sim grade vs 3D model badges, moving the simulator into /play.",
+      "Launched the Apex GP Sim home hub at the root URL with circuit lap maps, car cards, and Sim grade vs 3D model badges, moving the simulator into /play.",
       "Added Istanbul Park, rebuilt RISE Motordrome with FIA-style 3D kerb blocks and scanned asphalt and gravel textures, and completed the clean-room 6-DOF LC26 chassis, active aero, hybrid powertrain, and 3-layer Pirelli C1-C5 tyre physics.",
       "Added official race results with podium grid shots, automatic post-race AI cool-down laps, yellow and green multiplayer race flags, and time-trial rules for the Weekly challenge.",
       "Added automatic personal-best posting to online leaderboards, a privacy page explaining local and online storage, and real-time tyre smoke and skid marks tied to tread slip and lock-ups."
@@ -261,7 +261,7 @@
     "date": "2026-11-05",
     "title": "librecorsa.org launch, live car reflections, and starting fuel loads",
     "items": [
-      "Moved LibreCorsa to librecorsa.org with Cloudflare edge delivery, a migration bridge for saved browser data from GitHub Pages, and full static asset compression.",
+      "Moved Apex GP Sim to librecorsa.org with Cloudflare edge delivery, a migration bridge for saved browser data from GitHub Pages, and full static asset compression.",
       "Added live environment reflections and soft contact shadows on every car, positional 3D audio for AI opponents and remote multiplayer cars, and meshopt-compressed trackside props.",
       "Added fuel tank weight simulation and starting fuel sliders on the F1 and GT3 setup sheets, alongside realism-ranked online leaderboards that record assists, tyres, and physics versions.",
       "Tightened multiplayer packet validation, dry-line syncing in wet sessions, ABS slip-angle behaviour, and WebHID 500 Hz force-feedback subframe playback."
@@ -307,7 +307,7 @@
     "date": "2026-10-30",
     "title": "Official cryptocurrency disclaimer",
     "items": [
-      "Added an explicit disclaimer warning players about unauthorized cryptocurrency tokens claiming association with LibreCorsa."
+      "Added an explicit disclaimer warning players about unauthorized cryptocurrency tokens claiming association with Apex GP Sim."
     ],
     "commits": 1,
     "lastSha": "ba7ba77583f7d8f638e8ccd59e08d6276b4ee573"
@@ -354,9 +354,9 @@
   },
   {
     "date": "2026-10-18",
-    "title": "LibreCorsa rebrand, Broadcast HUDs, and online leaderboards",
+    "title": "Apex GP Sim rebrand, Broadcast HUDs, and online leaderboards",
     "items": [
-      "Rebranded the project to LibreCorsa with Broadcast, Wheel Dash, and Telemetry HUD presets and an in-menu car and track request form.",
+      "Rebranded the project to Apex GP Sim with Broadcast, Wheel Dash, and Telemetry HUD presets and an in-menu car and track request form.",
       "Added online lap leaderboards with device-key driver name claiming and first-lap upload validation fixes.",
       "Compressed circuit models, refined Suzuka's track geometry, and improved WebHID wheel pairing status feedback."
     ],

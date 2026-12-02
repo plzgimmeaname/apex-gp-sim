@@ -176,15 +176,15 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} thủ công",
     "recordDetail": "{boards}: chạm để xem đường đua",
-    "ogDetail": "Đã lái LibreCorsa trên Vật lý V1",
+    "ogDetail": "Đã lái Apex GP Sim trên Vật lý V1",
     "bulbDetailNote": "Đóng góp ý tưởng: {note}",
     "bulbDetail": "Ý tưởng hoặc đóng góp cho cộng đồng",
     "creator": "Người tạo",
-    "creatorDetail": "Đã tạo ra LibreCorsa",
+    "creatorDetail": "Đã tạo ra Apex GP Sim",
     "supporter": "Người ủng hộ",
     "supporterMonthly": "Người ủng hộ hằng tháng",
-    "supporterDetail": "Ủng hộ LibreCorsa",
-    "supporterMonthlyDetail": "Ủng hộ LibreCorsa mỗi tháng",
+    "supporterDetail": "Ủng hộ Apex GP Sim",
+    "supporterMonthlyDetail": "Ủng hộ Apex GP Sim mỗi tháng",
     "goat": "GOAT",
     "goatDetail": "Tay đua giàu thành tích nhất Đại sảnh Danh vọng. Nếu đồng hạng đầu, tất cả cùng nhận huy hiệu.",
     "stig": "S.T.I.G.",
@@ -230,7 +230,7 @@
     "eraDetail": "Chạy trên mô hình vật lý 2026, nên cảm giác lái giống xe năm 2026 hơn là như ở mùa giải gốc của nó.",
     "modBadge": "MOD",
     "mod": "Mod đã cài",
-    "modDetail": "Từ gói mod bạn đã cài, dùng một trong các mô hình xe của trò chơi. LibreCorsa chưa kiểm tra gói này và thành tích vòng sẽ không xuất hiện trên bảng xếp hạng trực tuyến."
+    "modDetail": "Từ gói mod bạn đã cài, dùng một trong các mô hình xe của trò chơi. Apex GP Sim chưa kiểm tra gói này và thành tích vòng sẽ không xuất hiện trên bảng xếp hạng trực tuyến."
   },
   "carClass": {
     "f1": "Xe công thức bánh hở",
@@ -245,8 +245,8 @@
   },
   "circuitQuality": {
     "originalBadge": "Nguyên bản",
-    "original": "Đường đua nguyên bản LibreCorsa",
-    "originalDetail": "Được xây dựng riêng cho LibreCorsa với mặt đường, gờ lề, độ cao địa hình và cảnh quan ven đường riêng.",
+    "original": "Đường đua nguyên bản Apex GP Sim",
+    "originalDetail": "Được xây dựng riêng cho Apex GP Sim với mặt đường, gờ lề, độ cao địa hình và cảnh quan ven đường riêng.",
     "simBadge": "Chuẩn mô phỏng",
     "sim": "Đường đua chuẩn mô phỏng",
     "simDetail": "Đường đua mô phỏng được dựng thủ công với lưới mặt đường, gờ lề, rào chắn và vật lý bề mặt riêng.",
@@ -255,7 +255,7 @@
     "scanDetail": "Chuyển đổi tự động từ mô hình 3D cộng đồng: mặt đường, gờ lề, vùng thoát hiểm và rào chắn được dựng lại từ lưới nên chi tiết có thể khác ngoài đời thực.",
     "modBadge": "MOD",
     "mod": "Mod đã cài",
-    "modDetail": "Từ gói mod bạn đã cài. LibreCorsa chưa kiểm tra gói này và thành tích vòng sẽ không xuất hiện trên bảng xếp hạng trực tuyến."
+    "modDetail": "Từ gói mod bạn đã cài. Apex GP Sim chưa kiểm tra gói này và thành tích vòng sẽ không xuất hiện trên bảng xếp hạng trực tuyến."
   },
   "circuitType": {
     "permanent": "Cố định",
@@ -801,8 +801,8 @@
     "raceStarted": "Cuộc đua đó đã bắt đầu mà chưa có bạn. Hãy tham gia lượt tiếp theo.",
     "raceTaken": "Bạn đã ở trong cuộc đua này ở một cửa sổ khác.",
     "raceBad": "Không thể tham gia cuộc đua. Hãy tải lại game và thử lại.",
-    "raceUpdate": "LibreCorsa vừa được cập nhật. Hãy tải lại trang để tham gia cuộc đua.",
-    "versionMismatch": "Phòng này đang chạy phiên bản LibreCorsa khác. Mọi người trong phòng cần tải lại trang.",
+    "raceUpdate": "Apex GP Sim vừa được cập nhật. Hãy tải lại trang để tham gia cuộc đua.",
+    "versionMismatch": "Phòng này đang chạy phiên bản Apex GP Sim khác. Mọi người trong phòng cần tải lại trang.",
     "roomServerUnreachable": "Không thể kết nối tới máy chủ phòng. Hãy kiểm tra kết nối và thử lại, hoặc dùng kết nối thủ công trong mục Nâng cao.",
     "idle": "Tạo phòng và gửi liên kết, hoặc tham gia bằng mã của bạn bè.",
     "openingRoom": "Đang mở phòng {code}…",
@@ -833,15 +833,15 @@
     "ready": "Sẵn sàng. Các thẻ trong trình duyệt này sẽ tự tìm thấy nhau; thiết bị khác tham gia bằng mã phòng."
   },
   "downloads": {
-    "windowsZipNote": "Giải nén vào bất kỳ thư mục nào có quyền ghi (không phải Program Files) rồi chạy LibreCorsa.exe trong thư mục LibreCorsa. Cho đến khi việc ký mã qua SignPath Foundation được duyệt, SmartScreen có thể chặn tệp: nhấp Thông tin thêm, rồi chọn Vẫn chạy.",
+    "windowsZipNote": "Giải nén vào bất kỳ thư mục nào có quyền ghi (không phải Program Files) rồi chạy Apex GP Sim.exe trong thư mục Apex GP Sim. Cho đến khi việc ký mã qua SignPath Foundation được duyệt, SmartScreen có thể chặn tệp: nhấp Thông tin thêm, rồi chọn Vẫn chạy.",
     "windowsZipLabel": "Tải xuống .zip",
     "windowsZipDetail": "Windows x64",
-    "macosDmgNote": "Mở tệp .dmg và kéo LibreCorsa vào Ứng dụng. Apple chưa công chứng ứng dụng này, nên lần đầu macOS chặn mở: vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật rồi nhấp Vẫn mở.",
+    "macosDmgNote": "Mở tệp .dmg và kéo Apex GP Sim vào Ứng dụng. Apple chưa công chứng ứng dụng này, nên lần đầu macOS chặn mở: vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật rồi nhấp Vẫn mở.",
     "macosArm64Label": "Apple Silicon (.dmg)",
     "macosArm64Detail": "Máy Mac chip Apple Silicon",
     "macosX64Label": "Intel (.dmg)",
     "macosX64Detail": "Máy Mac Intel x64",
-    "linuxTarNote": "Giải nén vào bất kỳ đâu rồi chạy librecorsa trong thư mục LibreCorsa. Lần khởi chạy đầu tiên sẽ thêm LibreCorsa vào menu ứng dụng của bạn:",
+    "linuxTarNote": "Giải nén vào bất kỳ đâu rồi chạy librecorsa trong thư mục Apex GP Sim. Lần khởi chạy đầu tiên sẽ thêm Apex GP Sim vào menu ứng dụng của bạn:",
     "linuxTarLabel": "Tải xuống .tar.gz",
     "linuxX64Detail": "Linux x64",
     "androidInstallNote": "Tệp APK phát hành đã ký số. Cho phép cài đặt từ trình duyệt khi được hỏi; ứng dụng xác thực với librecorsa.org và mở không có thanh địa chỉ.",

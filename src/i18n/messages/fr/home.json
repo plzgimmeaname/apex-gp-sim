@@ -23,7 +23,7 @@
     "unread": "(mises à jour non lues)",
     "sections": "Sections",
     "skip": "Passer au contenu",
-    "heading": "LibreCorsa : simulateur de course gratuit et open source dans votre navigateur",
+    "heading": "Apex GP Sim : simulateur de course gratuit et open source dans votre navigateur",
     "drive": "Conduire",
     "prompts": {
       "move": "Déplacer",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Faire un don",
-      "hint": "Pour garder LibreCorsa gratuit et ses serveurs en marche",
-      "label": "Faire un don : soutenir LibreCorsa et les moddeurs qui ont créé ses circuits et ses voitures"
+      "hint": "Pour garder Apex GP Sim gratuit et ses serveurs en marche",
+      "label": "Faire un don : soutenir Apex GP Sim et les moddeurs qui ont créé ses circuits et ses voitures"
     },
     "whatsNew": {
       "intro": "Notes de version et mises à jour récentes.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Simulateur de course gratuit et open source dans le navigateur.",
       "addMod": "Ajoutez votre mod",
-      "addModText": "Vous avez créé un mod de voiture ou de circuit et vous voulez le voir dans LibreCorsa ? Écrivez-moi à <mail>{email}</mail> avec un lien. Chaque moddeur est crédité par son nom dans le jeu.",
+      "addModText": "Vous avez créé un mod de voiture ou de circuit et vous voulez le voir dans Apex GP Sim ? Écrivez-moi à <mail>{email}</mail> avec un lien. Chaque moddeur est crédité par son nom dans le jeu.",
       "modders": "Les moddeurs",
       "moddersText": "Les circuits et les voitures sont leur travail, utilisés avec leur autorisation. Si l’un d’eux vous plaît, vous pouvez remercier directement son auteur.",
       "contributors": "Contributeurs au code",

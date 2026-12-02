@@ -23,7 +23,7 @@
     "unread": "(unread updates)",
     "sections": "Sections",
     "skip": "Skip to content",
-    "heading": "LibreCorsa: free open-source racing simulator in your browser",
+    "heading": "Apex GP Sim: free open-source racing simulator in your browser",
     "drive": "Drive",
     "prompts": {
       "move": "Move",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Donate",
-      "hint": "Keep LibreCorsa free and its servers running",
-      "label": "Donate: support LibreCorsa and the modders who made its circuits and cars"
+      "hint": "Keep Apex GP Sim free and its servers running",
+      "label": "Donate: support Apex GP Sim and the modders who made its circuits and cars"
     },
     "whatsNew": {
       "intro": "Patch notes and recent updates.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Free, open-source browser racing simulator.",
       "addMod": "Add your mod",
-      "addModText": "Made a car or track mod and want to see it in LibreCorsa? Email me at <mail>{email}</mail> with a link to it. Every modder gets credited by name in the game.",
+      "addModText": "Made a car or track mod and want to see it in Apex GP Sim? Email me at <mail>{email}</mail> with a link to it. Every modder gets credited by name in the game.",
       "modders": "The modders",
       "moddersText": "The circuits and cars are their work, used with their permission. If you enjoy one, you can thank its maker directly.",
       "contributors": "Code contributors",

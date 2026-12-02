@@ -176,15 +176,15 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manual",
     "recordDetail": "{boards}: ketuk untuk melihat sirkuit",
-    "ogDetail": "Mengemudikan LibreCorsa di Fisika V1",
+    "ogDetail": "Mengemudikan Apex GP Sim di Fisika V1",
     "bulbDetailNote": "Kontributor Ide: {note}",
     "bulbDetail": "Ide atau kontribusi komunitas",
     "creator": "Pembuat",
-    "creatorDetail": "Membuat LibreCorsa",
+    "creatorDetail": "Membuat Apex GP Sim",
     "supporter": "Pendukung",
     "supporterMonthly": "Pendukung Bulanan",
-    "supporterDetail": "Mendukung LibreCorsa",
-    "supporterMonthlyDetail": "Mendukung LibreCorsa setiap bulan",
+    "supporterDetail": "Mendukung Apex GP Sim",
+    "supporterMonthlyDetail": "Mendukung Apex GP Sim setiap bulan",
     "goat": "GOAT",
     "goatDetail": "Pembalap peraih medali terbanyak di Hall of Fame. Jika seri di puncak, semua berbagi lencana ini.",
     "stig": "S.T.I.G.",
@@ -230,7 +230,7 @@
     "eraDetail": "Menggunakan fisika 2026, sehingga pengendaliannya seperti mobil 2026, bukan seperti pada musim aslinya.",
     "modBadge": "MOD",
     "mod": "Mod terpasang",
-    "modDetail": "Dari paket mod yang kamu pasang, berbasis salah satu model kendaraan game. LibreCorsa belum memeriksanya, dan lap-nya tidak masuk ke papan waktu lap daring."
+    "modDetail": "Dari paket mod yang kamu pasang, berbasis salah satu model kendaraan game. Apex GP Sim belum memeriksanya, dan lap-nya tidak masuk ke papan waktu lap daring."
   },
   "carClass": {
     "f1": "Formula Open-Wheel",
@@ -245,8 +245,8 @@
   },
   "circuitQuality": {
     "originalBadge": "Orisinal",
-    "original": "Orisinal LibreCorsa",
-    "originalDetail": "Dibuat khusus untuk LibreCorsa dengan permukaan, kerb, elevasi, dan lanskap sisi trek tersendiri.",
+    "original": "Orisinal Apex GP Sim",
+    "originalDetail": "Dibuat khusus untuk Apex GP Sim dengan permukaan, kerb, elevasi, dan lanskap sisi trek tersendiri.",
     "simBadge": "Kelas sim",
     "sim": "Sirkuit kelas sim",
     "simDetail": "Sirkuit sim buatan tangan, dengan mesh jalan, kerb, pembatas, dan fisika permukaan tersendiri.",
@@ -255,7 +255,7 @@
     "scanDetail": "Dikonversi otomatis dari model 3D komunitas: jalan, kerb, area run-off, dan pembatas ditelusuri dari mesh, sehingga detailnya bisa berbeda dari sirkuit aslinya.",
     "modBadge": "MOD",
     "mod": "Mod terpasang",
-    "modDetail": "Dari paket mod yang kamu pasang. LibreCorsa belum memeriksanya, dan lap-nya tidak masuk ke papan waktu lap daring."
+    "modDetail": "Dari paket mod yang kamu pasang. Apex GP Sim belum memeriksanya, dan lap-nya tidak masuk ke papan waktu lap daring."
   },
   "circuitType": {
     "permanent": "Permanen",
@@ -801,8 +801,8 @@
     "raceStarted": "Balapan itu sudah dimulai tanpamu. Gabung ke balapan berikutnya.",
     "raceTaken": "Kamu sudah berada di balapan ini pada jendela lain.",
     "raceBad": "Gagal bergabung ke balapan. Muat ulang game dan coba lagi.",
-    "raceUpdate": "LibreCorsa telah diperbarui. Muat ulang halaman untuk bergabung ke balapan.",
-    "versionMismatch": "Ruang ini menjalankan versi LibreCorsa yang berbeda. Semua pemain di dalamnya perlu memuat ulang halaman.",
+    "raceUpdate": "Apex GP Sim telah diperbarui. Muat ulang halaman untuk bergabung ke balapan.",
+    "versionMismatch": "Ruang ini menjalankan versi Apex GP Sim yang berbeda. Semua pemain di dalamnya perlu memuat ulang halaman.",
     "roomServerUnreachable": "Tidak dapat menghubungi server ruang. Periksa koneksimu dan coba lagi, atau gunakan koneksi manual di bawah Lanjutan.",
     "idle": "Buat ruang dan kirim tautannya, atau gabung dengan kode temanmu.",
     "openingRoom": "Membuka ruang {code}…",
@@ -833,15 +833,15 @@
     "ready": "Siap. Tab di browser ini saling menemukan otomatis; perangkat lain bergabung dengan kode ruang."
   },
   "downloads": {
-    "windowsZipNote": "Ekstrak di mana saja yang bisa ditulis (bukan Program Files), lalu jalankan LibreCorsa.exe di dalam folder LibreCorsa. Sebelum penandatanganan kode lewat SignPath Foundation disetujui, SmartScreen mungkin menghentikannya: klik Info selengkapnya, lalu Tetap jalankan.",
+    "windowsZipNote": "Ekstrak di mana saja yang bisa ditulis (bukan Program Files), lalu jalankan Apex GP Sim.exe di dalam folder Apex GP Sim. Sebelum penandatanganan kode lewat SignPath Foundation disetujui, SmartScreen mungkin menghentikannya: klik Info selengkapnya, lalu Tetap jalankan.",
     "windowsZipLabel": "Unduh .zip",
     "windowsZipDetail": "Windows x64",
-    "macosDmgNote": "Buka .dmg dan seret LibreCorsa ke Aplikasi. Apple belum menotarisasinya, jadi saat pertama kali macOS menghentikannya: buka Pengaturan Sistem > Privasi & Keamanan lalu klik Tetap Buka.",
+    "macosDmgNote": "Buka .dmg dan seret Apex GP Sim ke Aplikasi. Apple belum menotarisasinya, jadi saat pertama kali macOS menghentikannya: buka Pengaturan Sistem > Privasi & Keamanan lalu klik Tetap Buka.",
     "macosArm64Label": "Apple Silicon (.dmg)",
     "macosArm64Detail": "Mac Apple Silicon",
     "macosX64Label": "Intel (.dmg)",
     "macosX64Detail": "Mac Intel x64",
-    "linuxTarNote": "Ekstrak di mana saja lalu jalankan librecorsa di dalam folder LibreCorsa. Saat pertama kali dijalankan, LibreCorsa akan ditambahkan ke menu aplikasimu:",
+    "linuxTarNote": "Ekstrak di mana saja lalu jalankan librecorsa di dalam folder Apex GP Sim. Saat pertama kali dijalankan, Apex GP Sim akan ditambahkan ke menu aplikasimu:",
     "linuxTarLabel": "Unduh .tar.gz",
     "linuxX64Detail": "Linux x64",
     "androidInstallNote": "APK rilis bertanda tangan. Izinkan pemasangan dari browser saat diminta; aplikasi diverifikasi terhadap librecorsa.org dan terbuka tanpa bilah URL.",

@@ -23,7 +23,7 @@
     "unread": "(ungelesene Updates)",
     "sections": "Bereiche",
     "skip": "Zum Inhalt springen",
-    "heading": "LibreCorsa: kostenloser Open-Source-Rennsimulator im Browser",
+    "heading": "Apex GP Sim: kostenloser Open-Source-Rennsimulator im Browser",
     "drive": "Fahren",
     "prompts": {
       "move": "Bewegen",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Spenden",
-      "hint": "Damit LibreCorsa kostenlos bleibt und die Server laufen",
-      "label": "Spenden: LibreCorsa und die Modder hinter den Strecken und Autos unterstützen"
+      "hint": "Damit Apex GP Sim kostenlos bleibt und die Server laufen",
+      "label": "Spenden: Apex GP Sim und die Modder hinter den Strecken und Autos unterstützen"
     },
     "whatsNew": {
       "intro": "Patch Notes und aktuelle Updates.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Kostenloser Open-Source-Rennsimulator im Browser.",
       "addMod": "Deine Mod hinzufügen",
-      "addModText": "Du hast eine Auto- oder Streckenmod gebaut und möchtest sie in LibreCorsa sehen? Schreib mir eine E-Mail an <mail>{email}</mail> mit einem Link dazu. Jeder Modder wird im Spiel namentlich genannt.",
+      "addModText": "Du hast eine Auto- oder Streckenmod gebaut und möchtest sie in Apex GP Sim sehen? Schreib mir eine E-Mail an <mail>{email}</mail> mit einem Link dazu. Jeder Modder wird im Spiel namentlich genannt.",
       "modders": "Die Modder",
       "moddersText": "Die Strecken und Autos sind ihr Werk und werden mit ihrer Erlaubnis verwendet. Wenn dir eines gefällt, kannst du dich direkt beim Macher bedanken.",
       "contributors": "Code-Mitwirkende",

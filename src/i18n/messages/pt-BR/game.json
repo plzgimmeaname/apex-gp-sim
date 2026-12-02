@@ -176,15 +176,15 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manual",
     "recordDetail": "{boards}: toque para ver as pistas",
-    "ogDetail": "Dirigiu o LibreCorsa na Física V1",
+    "ogDetail": "Dirigiu o Apex GP Sim na Física V1",
     "bulbDetailNote": "Colaborador de ideias: {note}",
     "bulbDetail": "Ideia ou contribuição da comunidade",
     "creator": "Criador",
-    "creatorDetail": "Criou o LibreCorsa",
+    "creatorDetail": "Criou o Apex GP Sim",
     "supporter": "Apoiador",
     "supporterMonthly": "Apoiador mensal",
-    "supporterDetail": "Apoia o LibreCorsa",
-    "supporterMonthlyDetail": "Apoia o LibreCorsa todo mês",
+    "supporterDetail": "Apoia o Apex GP Sim",
+    "supporterMonthlyDetail": "Apoia o Apex GP Sim todo mês",
     "goat": "GOAT",
     "goatDetail": "Piloto mais condecorado do Hall da Fama. Em caso de empate no topo, todos dividem o emblema.",
     "stig": "S.T.I.G.",
@@ -230,7 +230,7 @@
     "eraDetail": "Usa a física de 2026, então se comporta como um carro de 2026 e não como na sua própria temporada.",
     "modBadge": "MOD",
     "mod": "Mods instalados",
-    "modDetail": "Vem de um pacote de mods que você instalou e usa um dos modelos de veículo do jogo. O LibreCorsa não o verificou, e as voltas com ele ficam fora dos rankings online."
+    "modDetail": "Vem de um pacote de mods que você instalou e usa um dos modelos de veículo do jogo. O Apex GP Sim não o verificou, e as voltas com ele ficam fora dos rankings online."
   },
   "carClass": {
     "f1": "Monopostos de fórmula",
@@ -245,8 +245,8 @@
   },
   "circuitQuality": {
     "originalBadge": "ORIGINAL",
-    "original": "Originais do LibreCorsa",
-    "originalDetail": "Feito para o LibreCorsa, com superfícies, zebras, relevo e cenário próprios.",
+    "original": "Originais do Apex GP Sim",
+    "originalDetail": "Feito para o Apex GP Sim, com superfícies, zebras, relevo e cenário próprios.",
     "simBadge": "NÍVEL SIM",
     "sim": "Circuitos de nível sim",
     "simDetail": "Um circuito de simulador feito à mão, com malhas próprias de pista, zebras e barreiras e física de superfície.",
@@ -255,7 +255,7 @@
     "scanDetail": "Convertido automaticamente de um modelo 3D da comunidade: pista, zebras, áreas de escape e barreiras são traçadas a partir da malha, então os detalhes podem diferir do local real.",
     "modBadge": "MOD",
     "mod": "Mods instalados",
-    "modDetail": "Vem de um pacote de mods que você instalou. O LibreCorsa não o verificou, e as voltas nele ficam fora dos rankings online."
+    "modDetail": "Vem de um pacote de mods que você instalou. O Apex GP Sim não o verificou, e as voltas nele ficam fora dos rankings online."
   },
   "circuitType": {
     "permanent": "Permanente",
@@ -801,8 +801,8 @@
     "raceStarted": "Essa corrida começou sem você. Entre na próxima.",
     "raceTaken": "Você já está nesta corrida em outra janela.",
     "raceBad": "Não foi possível entrar na corrida. Recarregue o jogo e tente de novo.",
-    "raceUpdate": "O LibreCorsa foi atualizado. Recarregue a página para entrar na corrida.",
-    "versionMismatch": "Esta sala usa outra versão do LibreCorsa. Todos nela precisam recarregar a página.",
+    "raceUpdate": "O Apex GP Sim foi atualizado. Recarregue a página para entrar na corrida.",
+    "versionMismatch": "Esta sala usa outra versão do Apex GP Sim. Todos nela precisam recarregar a página.",
     "roomServerUnreachable": "Não foi possível acessar o servidor de salas. Verifique sua conexão e tente de novo, ou use uma conexão manual em Avançado.",
     "idle": "Crie uma sala e envie o link, ou entre com o código de um amigo.",
     "openingRoom": "Abrindo a sala {code}…",
@@ -833,15 +833,15 @@
     "ready": "Pronto. As abas deste navegador se encontram sozinhas; outros dispositivos entram com um código de sala."
   },
   "downloads": {
-    "windowsZipNote": "Descompacte em qualquer pasta em que você possa gravar (não em Program Files) e execute LibreCorsa.exe na pasta LibreCorsa. Até a assinatura de código pela SignPath Foundation ser aprovada, o SmartScreen pode bloqueá-lo: clique em Mais informações e depois em Executar assim mesmo.",
+    "windowsZipNote": "Descompacte em qualquer pasta em que você possa gravar (não em Program Files) e execute Apex GP Sim.exe na pasta Apex GP Sim. Até a assinatura de código pela SignPath Foundation ser aprovada, o SmartScreen pode bloqueá-lo: clique em Mais informações e depois em Executar assim mesmo.",
     "windowsZipLabel": "Baixar .zip",
     "windowsZipDetail": "Windows x64",
-    "macosDmgNote": "Abra o .dmg e arraste o LibreCorsa para Aplicativos. A Apple ainda não o autenticou, então na primeira vez o macOS o bloqueia: abra Ajustes do Sistema > Privacidade e Segurança e clique em Abrir Mesmo Assim.",
+    "macosDmgNote": "Abra o .dmg e arraste o Apex GP Sim para Aplicativos. A Apple ainda não o autenticou, então na primeira vez o macOS o bloqueia: abra Ajustes do Sistema > Privacidade e Segurança e clique em Abrir Mesmo Assim.",
     "macosArm64Label": "Apple Silicon (.dmg)",
     "macosArm64Detail": "Macs Apple Silicon",
     "macosX64Label": "Intel (.dmg)",
     "macosX64Detail": "Macs Intel x64",
-    "linuxTarNote": "Descompacte em qualquer lugar e execute librecorsa na pasta LibreCorsa. Na primeira vez que abre, ele adiciona o LibreCorsa ao seu menu de aplicativos:",
+    "linuxTarNote": "Descompacte em qualquer lugar e execute librecorsa na pasta Apex GP Sim. Na primeira vez que abre, ele adiciona o Apex GP Sim ao seu menu de aplicativos:",
     "linuxTarLabel": "Baixar .tar.gz",
     "linuxX64Detail": "Linux x64",
     "androidInstallNote": "APK de lançamento assinado. Permita a instalação pelo navegador quando solicitado; ele se verifica em librecorsa.org e abre sem barra de endereço.",

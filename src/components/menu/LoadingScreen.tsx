@@ -140,7 +140,7 @@ const LightColumn: React.FC<{ lit: boolean; ready: boolean }> = ({ lit, ready })
 };
 
 /**
- * Full-screen LibreCorsa loading screen: the circuit draws itself in Corsa Volt as the assets arrive and the
+ * Full-screen Apex GP Sim loading screen: the circuit draws itself in Corsa Volt as the assets arrive and the
  * five start lights fill; once everything is ready the lights go out and any key / click / controller button continues.
  */
 export const LoadingScreen: React.FC<{

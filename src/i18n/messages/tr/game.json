@@ -176,15 +176,15 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} elle",
     "recordDetail": "{boards}: pistleri görmek için dokun",
-    "ogDetail": "LibreCorsa’yı Fizik V1 ile sürdü",
+    "ogDetail": "Apex GP Sim’yı Fizik V1 ile sürdü",
     "bulbDetailNote": "Fikir Veren: {note}",
     "bulbDetail": "Fikir veya topluluk katkısı",
     "creator": "Yapımcı",
-    "creatorDetail": "LibreCorsa’yı yaptı",
+    "creatorDetail": "Apex GP Sim’yı yaptı",
     "supporter": "Destekçi",
     "supporterMonthly": "Aylık Destekçi",
-    "supporterDetail": "LibreCorsa’yı destekliyor",
-    "supporterMonthlyDetail": "LibreCorsa’yı her ay destekliyor",
+    "supporterDetail": "Apex GP Sim’yı destekliyor",
+    "supporterMonthlyDetail": "Apex GP Sim’yı her ay destekliyor",
     "goat": "GOAT",
     "goatDetail": "Onur Listesi’nin en çok madalyalı pilotu. Zirvede eşitlik varsa rozeti hepsi paylaşır.",
     "stig": "S.T.I.G.",
@@ -230,7 +230,7 @@
     "eraDetail": "2026 fiziğiyle sürülür; kendi sezonundaki gibi değil 2026 aracı gibi tepki verir.",
     "modBadge": "MOD",
     "mod": "Yüklü modlar",
-    "modDetail": "Yüklediğin bir mod paketinden gelir ve oyunun araç modellerinden birini kullanır. LibreCorsa bunu denetlemedi; turları çevrimiçi tur tablolarına girmez."
+    "modDetail": "Yüklediğin bir mod paketinden gelir ve oyunun araç modellerinden birini kullanır. Apex GP Sim bunu denetlemedi; turları çevrimiçi tur tablolarına girmez."
   },
   "carClass": {
     "f1": "Formula Açık Tekerlekli",
@@ -245,8 +245,8 @@
   },
   "circuitQuality": {
     "originalBadge": "Özgün",
-    "original": "LibreCorsa özgünleri",
-    "originalDetail": "Kendi yüzeyleri, kerbleri, yükseltisi ve pist kenarı detaylarıyla LibreCorsa için yapıldı.",
+    "original": "Apex GP Sim özgünleri",
+    "originalDetail": "Kendi yüzeyleri, kerbleri, yükseltisi ve pist kenarı detaylarıyla Apex GP Sim için yapıldı.",
     "simBadge": "Sim seviyesi",
     "sim": "Sim seviyesi pistler",
     "simDetail": "Kendi yol, kerb ve bariyer modelleri ile yüzey fiziğine sahip, elle yapılmış sim pisti.",
@@ -255,7 +255,7 @@
     "scanDetail": "Topluluk yapımı 3B modelden otomatik dönüştürüldü: yol, kerbler, kaçış alanları ve bariyerler modelden çıkarıldığı için gerçek pistten farklılıklar olabilir.",
     "modBadge": "MOD",
     "mod": "Yüklü modlar",
-    "modDetail": "Yüklediğin bir mod paketinden gelir. LibreCorsa bunu denetlemedi; turları çevrimiçi tur tablolarına girmez."
+    "modDetail": "Yüklediğin bir mod paketinden gelir. Apex GP Sim bunu denetlemedi; turları çevrimiçi tur tablolarına girmez."
   },
   "circuitType": {
     "permanent": "Kalıcı",
@@ -801,8 +801,8 @@
     "raceStarted": "Bu yarış sensiz başladı. Bir sonrakine katıl.",
     "raceTaken": "Bu yarışta zaten başka bir pencerede yer alıyorsun.",
     "raceBad": "Yarışa katılınamadı. Oyunu yenileyip tekrar dene.",
-    "raceUpdate": "LibreCorsa güncellendi. Yarışa katılmak için sayfayı yenile.",
-    "versionMismatch": "Bu oda LibreCorsa’nın farklı bir sürümünü çalıştırıyor. Odadaki herkesin sayfayı yenilemesi gerekiyor.",
+    "raceUpdate": "Apex GP Sim güncellendi. Yarışa katılmak için sayfayı yenile.",
+    "versionMismatch": "Bu oda Apex GP Sim’nın farklı bir sürümünü çalıştırıyor. Odadaki herkesin sayfayı yenilemesi gerekiyor.",
     "roomServerUnreachable": "Oda sunucusuna ulaşılamadı. Bağlantını kontrol edip tekrar dene veya Gelişmiş altından manuel bağlantı kullan.",
     "idle": "Bir oda kurup bağlantıyı gönder ya da arkadaşının koduyla katıl.",
     "openingRoom": "{code} odası açılıyor…",
@@ -833,15 +833,15 @@
     "ready": "Hazır. Bu tarayıcıdaki sekmeler birbirini otomatik bulur; diğer cihazlar oda koduyla katılır."
   },
   "downloads": {
-    "windowsZipNote": "Yazma iznin olan herhangi bir yere (Program Files olmasın) çıkar ve LibreCorsa klasöründeki LibreCorsa.exe dosyasını çalıştır. SignPath Foundation üzerinden kod imzalaması onaylanana kadar SmartScreen onu durdurabilir: Ek bilgi’ye, ardından Yine de çalıştır’a tıkla.",
+    "windowsZipNote": "Yazma iznin olan herhangi bir yere (Program Files olmasın) çıkar ve Apex GP Sim klasöründeki Apex GP Sim.exe dosyasını çalıştır. SignPath Foundation üzerinden kod imzalaması onaylanana kadar SmartScreen onu durdurabilir: Ek bilgi’ye, ardından Yine de çalıştır’a tıkla.",
     "windowsZipLabel": ".zip indir",
     "windowsZipDetail": "Windows x64",
-    "macosDmgNote": ".dmg dosyasını aç ve LibreCorsa’yı Uygulamalar’a sürükle. Apple onu henüz onaylamadı, bu yüzden macOS ilk açılışta durdurur: Sistem Ayarları > Gizlilik ve Güvenlik’i aç ve Yine de Aç’a tıkla.",
+    "macosDmgNote": ".dmg dosyasını aç ve Apex GP Sim’yı Uygulamalar’a sürükle. Apple onu henüz onaylamadı, bu yüzden macOS ilk açılışta durdurur: Sistem Ayarları > Gizlilik ve Güvenlik’i aç ve Yine de Aç’a tıkla.",
     "macosArm64Label": "Apple Silicon (.dmg)",
     "macosArm64Detail": "Apple Silicon Mac’ler",
     "macosX64Label": "Intel (.dmg)",
     "macosX64Detail": "Intel x64 Mac’ler",
-    "linuxTarNote": "Herhangi bir yere çıkar ve LibreCorsa klasöründeki librecorsa programını çalıştır. İlk açılışta LibreCorsa uygulama menüne eklenir:",
+    "linuxTarNote": "Herhangi bir yere çıkar ve Apex GP Sim klasöründeki librecorsa programını çalıştır. İlk açılışta Apex GP Sim uygulama menüne eklenir:",
     "linuxTarLabel": ".tar.gz indir",
     "linuxX64Detail": "Linux x64",
     "androidInstallNote": "İmzalı sürüm APK’sı. İstendiğinde tarayıcıdan yüklemeye izin ver; librecorsa.org üzerinden doğrulanır ve adres çubuğu olmadan açılır.",

@@ -23,7 +23,7 @@
     "unread": "(pembaruan belum dibaca)",
     "sections": "Bagian",
     "skip": "Lewati ke konten",
-    "heading": "LibreCorsa: simulator balap sumber terbuka gratis di browser",
+    "heading": "Apex GP Sim: simulator balap sumber terbuka gratis di browser",
     "drive": "Mengemudi",
     "prompts": {
       "move": "Pindah",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Donasi",
-      "hint": "Agar LibreCorsa tetap gratis dan servernya tetap jalan",
-      "label": "Donasi: dukung LibreCorsa dan para modder pembuat sirkuit dan mobilnya"
+      "hint": "Agar Apex GP Sim tetap gratis dan servernya tetap jalan",
+      "label": "Donasi: dukung Apex GP Sim dan para modder pembuat sirkuit dan mobilnya"
     },
     "whatsNew": {
       "intro": "Catatan patch dan pembaruan terbaru.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Simulator balap browser gratis dan sumber terbuka.",
       "addMod": "Tambahkan mod milikmu",
-      "addModText": "Kamu sudah membuat mod mobil atau sirkuit dan ingin melihatnya di LibreCorsa? Kirimi aku email di <mail>{email}</mail> beserta tautannya. Setiap modder akan dicantumkan namanya di dalam game.",
+      "addModText": "Kamu sudah membuat mod mobil atau sirkuit dan ingin melihatnya di Apex GP Sim? Kirimi aku email di <mail>{email}</mail> beserta tautannya. Setiap modder akan dicantumkan namanya di dalam game.",
       "modders": "Para modder",
       "moddersText": "Sirkuit dan mobil adalah karya mereka, digunakan atas izin mereka. Jika kamu menyukai salah satunya, kamu bisa berterima kasih langsung kepada pembuatnya.",
       "contributors": "Kontributor kode",

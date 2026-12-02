@@ -17,7 +17,7 @@ import { CURSOR_TILE, cx, MOTION } from "@/components/ui/styles";
 import { withBasePath } from "@/lib/base-path";
 import { useSavedInterfaceSettings, useUnits } from "@/lib/settings/ui-prefs";
 import { DISTANCE_LABEL, distanceIn, SPEED_LABEL, speedIn } from "@/lib/settings/units";
-import { AUTHOR_LINKS, DOCS_CONTROLS_URL, DOCS_FAQ_URL, DOCS_URL, REPO_URL, SITE_DESCRIPTION } from "@/lib/site";
+import { AUTHOR_LINKS, DOCS_CONTROLS_URL, DOCS_FAQ_URL, DOCS_URL, REPO_URL, SITE_DESCRIPTION, UPSTREAM_SITE_URL, UPSTREAM_URL } from "@/lib/site";
 import { CODE_CONTRIBUTORS } from "@/lib/contributors";
 import { useStoreBuild } from "@/lib/use-store-build";
 import { FeaturedBadges } from "./FeaturedBadges";
@@ -1046,6 +1046,11 @@ export const HomeHub: React.FC<{ data: HomeData }> = ({ data: built }) => {
           className={`flex shrink-0 items-center justify-between gap-4 border-t border-lc-line pt-3 pb-[max(0.875rem,env(safe-area-inset-bottom))] ${pad ? "" : "max-lg:hidden pointer-coarse:hidden"} ${GUTTER}`}
         >
           <PromptBar prompts={prompts} rule={false} />
+          <span className="text-[12px] text-lc-slate max-md:hidden">
+            Unofficial, renamed copy. Based on{" "}
+            <a href={UPSTREAM_SITE_URL} target="_blank" rel="noopener" className="underline">LibreCorsa</a> by Alp Yalay and contributors (
+            <a href={UPSTREAM_URL} target="_blank" rel="noopener" className="underline">source</a>, AGPL-3.0-or-later).
+          </span>
           {/* SignPath Foundation's terms want the words "Code signing policy" on the home page. The arrows and the pad
               pass over these; Tab reaches them. GitHub, the docs and the policy open in a new tab. This bar is in the
               page's HTML whatever section is open, so the docs pages players search for (FAQ, controls) are linked here */}

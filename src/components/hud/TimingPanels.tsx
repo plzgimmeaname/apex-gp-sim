@@ -197,7 +197,7 @@ export const TowerRows: React.FC<{
   );
 };
 
-/** Race order (LibreCorsa telemetry timing tower): position, class/livery bar, driver code, gaps and last laps */
+/** Race order (Apex GP Sim telemetry timing tower): position, class/livery bar, driver code, gaps and last laps */
 export const TimingTower: React.FC<{ race: RaceStatus; trackCode?: string; gaps?: "interval" | "leader" }> = ({ race, trackCode, gaps }) => {
   const tx = useTranslations("hud.timingPanels.tower");
   const region = useMemo(() => tx("region"), [tx]);

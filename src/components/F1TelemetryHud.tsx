@@ -352,7 +352,7 @@ function touchCarState(t: CarTelemetry, lights: boolean): TouchCarState {
 }
 
 /**
- * LibreCorsa In-Race Telemetry HUD: timing tower & lap delta top-left, start gantry and race control
+ * Apex GP Sim In-Race Telemetry HUD: timing tower & lap delta top-left, start gantry and race control
  * alerts top-centre, GPS circuit map top-right, 4-corner tyre matrix bottom-left, MoTeC speed cluster bottom-right.
  */
 export const F1TelemetryHud: React.FC<F1TelemetryHudProps> = (props) => {
@@ -925,7 +925,7 @@ export const F1TelemetryHud: React.FC<F1TelemetryHudProps> = (props) => {
         </div>
       ) : null}
 
-      {/* Bottom-left: LibreCorsa badge and key hints */}
+      {/* Bottom-left: Apex GP Sim badge and key hints */}
       {/* data-hud-floor: the lap board above this corner keeps clear of it */}
       <div data-hud-floor className="absolute bottom-3 start-3 flex flex-col items-start gap-2 sm:bottom-4 sm:start-4" style={anchor(scale, "bottom left")}>
         {showKeyHints ? (

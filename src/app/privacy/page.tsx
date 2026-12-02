@@ -7,7 +7,7 @@ import { CONTACT_EMAIL, REPO_URL, SITE_NAME } from "@/lib/site";
 // storage, cloudflare/api (boards, races, rooms, usage, accounts), the connection servers in multiplayer-sync.ts and
 // the desktop app's own requests (launcher/update.go, launcher/toolchain.go).
 // Change this page in the same commit as anything that changes what is stored or sent.
-const DESCRIPTION = "What LibreCorsa keeps in your browser, what it sends online and when, and how to have it removed.";
+const DESCRIPTION = "What Apex GP Sim keeps in your browser, what it sends online and when, and how to have it removed.";
 const UPDATED = "30 November 2026";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
     <SitePage>
       <SiteIntro title="Privacy">
         <p className={LEAD}>
-          LibreCorsa has no ads and no third-party trackers. Accounts are optional, and the only cookies are the ones
+          Apex GP Sim has no ads and no third-party trackers. Accounts are optional, and the only cookies are the ones
           that sign you in to one. You can play without an account and without giving a name. This page says what the
           game keeps, what it sends online and when.
         </p>
@@ -131,7 +131,7 @@ export default function PrivacyPage() {
           services. Signing in with Discord or Steam works the same way: the site keeps only the account id they give it.
         </p>
         <p className={READ}>
-          LibreCorsa’s use and transfer of information received from Google APIs adheres to the{" "}
+          Apex GP Sim’s use and transfer of information received from Google APIs adheres to the{" "}
           <a href="https://developers.google.com/terms/api-services-user-data-policy" className={TEXT_LINK}>
             Google API Services User Data Policy
           </a>
@@ -230,7 +230,7 @@ export default function PrivacyPage() {
           . Tell me the driver name; I will ask you to confirm it is yours.
         </p>
         <p className={READ}>
-          LibreCorsa is made and run by Alp Yalay. The code that does everything described here is open: the game and
+          Apex GP Sim is made and run by Alp Yalay. The code that does everything described here is open: the game and
           its online side are in the same{" "}
           <a href={REPO_URL} className={TEXT_LINK}>
             repository

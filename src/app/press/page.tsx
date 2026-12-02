@@ -21,13 +21,13 @@ import { CoverageList } from "./CoverageList";
 import { PlayerNumbers } from "./PlayerNumbers";
 import { CARD, CARD_ICON, CARD_LINK, day } from "./press-ui";
 
-const DESCRIPTION = "Coverage of LibreCorsa, the free browser racing sim, plus a press kit: facts, logos, screenshots and the trailer.";
+const DESCRIPTION = "Coverage of Apex GP Sim, the free browser racing sim, plus a press kit: facts, logos, screenshots and the trailer.";
 // The share card from src/app/opengraph-image.jpg: file-based images only cover the home page, so it's named here
 const SHARE_IMAGE = {
   url: "/opengraph-image.jpg",
   width: 1200,
   height: 630,
-  alt: "A LibreCorsa open-wheeler on the start-finish straight of RISE Motordrome",
+  alt: "A Apex GP Sim open-wheeler on the start-finish straight of RISE Motordrome",
 };
 
 export const metadata: Metadata = {
@@ -150,9 +150,9 @@ export default function PressPage() {
 
   return (
     <SitePage wide className="motion-safe:scroll-smooth">
-      <SiteIntro title="LibreCorsa in the press">
+      <SiteIntro title="Apex GP Sim in the press">
         <p className={LEAD}>
-          LibreCorsa is a free racing simulator that runs in your browser. I make it on my own. Here is what other people have
+          Apex GP Sim is a free racing simulator that runs in your browser. I make it on my own. Here is what other people have
           written and made about it, and everything you need to cover it yourself.
         </p>
         <div className="flex flex-wrap items-center gap-3">
@@ -183,7 +183,7 @@ export default function PressPage() {
         {articles.length ? (
           <CoverageList items={articles} />
         ) : (
-          <p className={READ}>Nothing yet. If you write about LibreCorsa or film it, tell me and I’ll add it here.</p>
+          <p className={READ}>Nothing yet. If you write about Apex GP Sim or film it, tell me and I’ll add it here.</p>
         )}
       </SiteSection>
 
@@ -266,7 +266,7 @@ export default function PressPage() {
                   </li>
                 ))}
               </ul>
-              <p className="lc-hint m-0 text-[13px]">Use these freely when writing about LibreCorsa. Please keep the logo’s colours as they are.</p>
+              <p className="lc-hint m-0 text-[13px]">Use these freely when writing about Apex GP Sim. Please keep the logo’s colours as they are.</p>
             </section>
           </div>
         </div>
@@ -274,7 +274,7 @@ export default function PressPage() {
         <div className="grid gap-3 lg:grid-cols-2">
           <div className={`${CARD} flex flex-col gap-4 p-4.5 sm:p-6`}>
             <p className="lc-body m-0 text-[16px] leading-[1.6]">
-              LibreCorsa is a free racing simulator that runs in a web browser, with nothing to install. You drive 15 cars across
+              Apex GP Sim is a free racing simulator that runs in a web browser, with nothing to install. You drive 15 cars across
               five classes (2026, 2025 and 2007 open-wheelers, GT3 cars, prototypes, classics and road cars) on 20 circuits and two hill
               climbs, in the dry or the rain, by day or at night. Work through a career ladder, take on weekly and permanent time
               trials, race AI drivers, set lap times against players around the world, or race friends online. It plays with a
@@ -282,7 +282,7 @@ export default function PressPage() {
               source.
             </p>
             <p className="lc-hint m-0 text-[13px]">
-              LibreCorsa is an independent fan project. It is not affiliated with Formula 1, the FIA, any team or any circuit.
+              Apex GP Sim is an independent fan project. It is not affiliated with Formula 1, the FIA, any team or any circuit.
             </p>
           </div>
 
@@ -346,7 +346,7 @@ export default function PressPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={withBasePath(`/press/rise/${RISE_AERIAL.file}`)}
-              alt={`${RISE_AERIAL.alt}, from the same angle in LibreCorsa’s model`}
+              alt={`${RISE_AERIAL.alt}, from the same angle in Apex GP Sim’s model`}
               width={3072}
               height={2048}
               loading="lazy"
@@ -372,7 +372,7 @@ export default function PressPage() {
           <a href={`mailto:${CONTACT_EMAIL}`} translate="no" className={TEXT_LINK}>
             {CONTACT_EMAIL}
           </a>
-          . Wrote something about LibreCorsa? Send me the link and I’ll add it to this page.
+          . Wrote something about Apex GP Sim? Send me the link and I’ll add it to this page.
         </p>
       </SiteSection>
     </SitePage>

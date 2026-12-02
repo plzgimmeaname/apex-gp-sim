@@ -176,15 +176,15 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manuel(s)",
     "recordDetail": "{boards}: touchez pour voir les circuits",
-    "ogDetail": "A conduit LibreCorsa sur la Physique V1",
+    "ogDetail": "A conduit Apex GP Sim sur la Physique V1",
     "bulbDetailNote": "Contributeur d’idées : {note}",
     "bulbDetail": "Idée ou contribution de la communauté",
     "creator": "Créateur",
-    "creatorDetail": "A créé LibreCorsa",
+    "creatorDetail": "A créé Apex GP Sim",
     "supporter": "Soutien",
     "supporterMonthly": "Soutien mensuel",
-    "supporterDetail": "Soutient LibreCorsa",
-    "supporterMonthlyDetail": "Soutient LibreCorsa chaque mois",
+    "supporterDetail": "Soutient Apex GP Sim",
+    "supporterMonthlyDetail": "Soutient Apex GP Sim chaque mois",
     "goat": "GOAT",
     "goatDetail": "Pilote le plus décoré du Hall of Fame. En cas d’égalité en tête, tous partagent le badge.",
     "stig": "S.T.I.G.",
@@ -230,7 +230,7 @@
     "eraDetail": "Roule sur la physique 2026, donc se conduit comme une voiture de 2026 plutôt que comme à son époque.",
     "modBadge": "MOD",
     "mod": "Mods installés",
-    "modDetail": "Issue d’un pack de mods que vous avez installé, basée sur l’un des modèles de véhicules du jeu. LibreCorsa ne l’a pas vérifiée, et ses tours ne figurent pas dans les classements en ligne."
+    "modDetail": "Issue d’un pack de mods que vous avez installé, basée sur l’un des modèles de véhicules du jeu. Apex GP Sim ne l’a pas vérifiée, et ses tours ne figurent pas dans les classements en ligne."
   },
   "carClass": {
     "f1": "Formule monoplace",
@@ -245,8 +245,8 @@
   },
   "circuitQuality": {
     "originalBadge": "ORIGINAL",
-    "original": "Originaux LibreCorsa",
-    "originalDetail": "Conçu pour LibreCorsa avec ses propres revêtements, vibreurs, dénivelés et décors en bord de piste.",
+    "original": "Originaux Apex GP Sim",
+    "originalDetail": "Conçu pour Apex GP Sim avec ses propres revêtements, vibreurs, dénivelés et décors en bord de piste.",
     "simBadge": "QUALITÉ SIM",
     "sim": "Circuits qualité sim",
     "simDetail": "Un circuit sim fait main, avec ses propres maillages de route, de vibreurs et de barrières et sa physique de surface.",
@@ -255,7 +255,7 @@
     "scanDetail": "Converti automatiquement depuis un modèle 3D de la communauté : la route, les vibreurs, les zones de dégagement et les barrières sont tracés d’après le maillage, donc certains détails peuvent différer du vrai site.",
     "modBadge": "MOD",
     "mod": "Mods installés",
-    "modDetail": "Issu d’un pack de mods que vous avez installé. LibreCorsa ne l’a pas vérifié, et ses tours ne figurent pas dans les classements en ligne."
+    "modDetail": "Issu d’un pack de mods que vous avez installé. Apex GP Sim ne l’a pas vérifié, et ses tours ne figurent pas dans les classements en ligne."
   },
   "circuitType": {
     "permanent": "Permanent",
@@ -801,8 +801,8 @@
     "raceStarted": "Cette course a démarré sans vous. Rejoignez la suivante.",
     "raceTaken": "Vous participez déjà à cette course dans une autre fenêtre.",
     "raceBad": "Impossible de rejoindre la course. Rechargez le jeu et réessayez.",
-    "raceUpdate": "LibreCorsa a été mis à jour. Rechargez la page pour rejoindre la course.",
-    "versionMismatch": "Ce salon utilise une autre version de LibreCorsa. Tout le monde doit recharger la page.",
+    "raceUpdate": "Apex GP Sim a été mis à jour. Rechargez la page pour rejoindre la course.",
+    "versionMismatch": "Ce salon utilise une autre version de Apex GP Sim. Tout le monde doit recharger la page.",
     "roomServerUnreachable": "Impossible de joindre le serveur du salon. Vérifiez votre connexion et réessayez, ou utilisez une connexion manuelle dans Avancé.",
     "idle": "Créez un salon et envoyez le lien, ou rejoignez-en un avec le code d’un ami.",
     "openingRoom": "Ouverture du salon {code}…",
@@ -833,15 +833,15 @@
     "ready": "Prêt. Les onglets de ce navigateur se trouvent entre eux ; les autres appareils rejoignent avec un code de salon."
   },
   "downloads": {
-    "windowsZipNote": "Décompressez-le dans un dossier où vous avez les droits d’écriture (pas dans Program Files) et lancez LibreCorsa.exe dans le dossier LibreCorsa. Tant que sa signature de code via SignPath Foundation n’est pas approuvée, SmartScreen peut le bloquer : cliquez sur Informations complémentaires, puis sur Exécuter quand même.",
+    "windowsZipNote": "Décompressez-le dans un dossier où vous avez les droits d’écriture (pas dans Program Files) et lancez Apex GP Sim.exe dans le dossier Apex GP Sim. Tant que sa signature de code via SignPath Foundation n’est pas approuvée, SmartScreen peut le bloquer : cliquez sur Informations complémentaires, puis sur Exécuter quand même.",
     "windowsZipLabel": "Télécharger le .zip",
     "windowsZipDetail": "Windows x64",
-    "macosDmgNote": "Ouvrez le .dmg et glissez LibreCorsa dans Applications. Apple ne l’a pas encore notarié, donc au premier blocage de macOS : ouvrez Réglages Système > Confidentialité et sécurité, puis cliquez sur Ouvrir quand même.",
+    "macosDmgNote": "Ouvrez le .dmg et glissez Apex GP Sim dans Applications. Apple ne l’a pas encore notarié, donc au premier blocage de macOS : ouvrez Réglages Système > Confidentialité et sécurité, puis cliquez sur Ouvrir quand même.",
     "macosArm64Label": "Apple Silicon (.dmg)",
     "macosArm64Detail": "Mac Apple Silicon",
     "macosX64Label": "Intel (.dmg)",
     "macosX64Detail": "Mac Intel x64",
-    "linuxTarNote": "Décompressez-le où vous voulez et lancez librecorsa dans le dossier LibreCorsa. Au premier lancement, LibreCorsa s’ajoute à votre menu d’applications :",
+    "linuxTarNote": "Décompressez-le où vous voulez et lancez librecorsa dans le dossier Apex GP Sim. Au premier lancement, Apex GP Sim s’ajoute à votre menu d’applications :",
     "linuxTarLabel": "Télécharger le .tar.gz",
     "linuxX64Detail": "Linux x64",
     "androidInstallNote": "APK officiel signé. Autorisez l’installation depuis votre navigateur quand on vous le demande ; il se vérifie auprès de librecorsa.org et s’ouvre sans barre d’adresse.",

@@ -65,7 +65,7 @@ import {
 } from "./game-style-parts";
 
 /**
- * GT-Like: the race screen laid out the way a road-racing game lays it out, in LibreCorsa's visual language.
+ * GT-Like: the race screen laid out the way a road-racing game lays it out, in Apex GP Sim's visual language.
  * Top-left framed position/lap plate over a windowed running order with a protruding gap-to-leader tag and fastest-lap
  * footer; top-centre segmented lap timer flashing sectors and laps with Best/PB and gap blocks; top-right circuit map
  * over chalk-badged lap history; bottom-left chassis silhouette with four vertical tread/heat bars and session clock;

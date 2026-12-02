@@ -23,7 +23,7 @@
     "unread": "(okunmamış güncellemeler)",
     "sections": "Bölümler",
     "skip": "İçeriğe geç",
-    "heading": "LibreCorsa: tarayıcında ücretsiz, açık kaynaklı yarış simülatörü",
+    "heading": "Apex GP Sim: tarayıcında ücretsiz, açık kaynaklı yarış simülatörü",
     "drive": "Sür",
     "prompts": {
       "move": "Gezin",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Bağış yap",
-      "hint": "LibreCorsa ücretsiz kalsın, sunucular çalışsın",
-      "label": "Bağış yap: LibreCorsa’yı ve pistleri ile arabaları yapan modcuları destekle"
+      "hint": "Apex GP Sim ücretsiz kalsın, sunucular çalışsın",
+      "label": "Bağış yap: Apex GP Sim’yı ve pistleri ile arabaları yapan modcuları destekle"
     },
     "whatsNew": {
       "intro": "Yama notları ve son güncellemeler.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Ücretsiz, açık kaynaklı tarayıcı yarış simülatörü.",
       "addMod": "Modunu ekle",
-      "addModText": "Bir araç veya pist modu yaptın ve LibreCorsa’da görmek mi istiyorsun? Bağlantısıyla birlikte bana <mail>{email}</mail> adresinden e-posta gönder. Her mod yapımcısı oyunda adıyla anılır.",
+      "addModText": "Bir araç veya pist modu yaptın ve Apex GP Sim’da görmek mi istiyorsun? Bağlantısıyla birlikte bana <mail>{email}</mail> adresinden e-posta gönder. Her mod yapımcısı oyunda adıyla anılır.",
       "modders": "Mod yapımcıları",
       "moddersText": "Pistler ve araçlar onların emeği, izinleriyle kullanılıyor. Beğendiğin bir iş varsa yapımcısına doğrudan teşekkür edebilirsin.",
       "contributors": "Koda katkıda bulunanlar",

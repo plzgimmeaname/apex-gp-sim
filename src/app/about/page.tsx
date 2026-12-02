@@ -5,10 +5,10 @@ import { LEAD, READ, SiteIntro, SitePage, SiteSection, TEXT_LINK } from "@/compo
 import enHome from "@/i18n/messages/en/home.json";
 import { CONTACT_EMAIL, DOCS_URL, REPO_URL, SITE_NAME } from "@/lib/site";
 
-// What LibreCorsa is and what signing in is for, as a page that reads the same without running any script: the home
+// What Apex GP Sim is and what signing in is for, as a page that reads the same without running any script: the home
 // page's About tab says the same only once the page runs. It is also the home page link on Google's sign-in consent
 // screen, which Google's review reads this way.
-const DESCRIPTION = "What LibreCorsa is, what is in it, and what signing in is for.";
+const DESCRIPTION = "What Apex GP Sim is, what is in it, and what signing in is for.";
 
 export const metadata: Metadata = {
   title: "About",
