@@ -26,6 +26,8 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import layouts
+import envs
+import scenery
 
 CID = os.environ['APEX_ID']
 CI = layouts.C[CID]
@@ -272,8 +274,15 @@ def build():
          lambda i, o: z_at(i, 1, 21.0, HW) + (o - 21.0) * 0.5, 'Stand', lat=1)
     lo, hi = P.min(0) - 400.0, P.max(0) + 400.0
     gzv = float(ZC.min()) - 1.5
-    add_mesh('Ground', [(lo[0], lo[1], gzv), (hi[0], lo[1], gzv), (hi[0], hi[1], gzv), (lo[0], hi[1], gzv)],
-             [(0, 1, 2, 3)], ['Ground'])
+    env = envs.ENVS.get(CID)
+    if env is None:
+        add_mesh('Ground', [(lo[0], lo[1], gzv), (hi[0], lo[1], gzv), (hi[0], hi[1], gzv), (lo[0], hi[1], gzv)],
+                 [(0, 1, 2, 3)], ['Ground'])
+    else:  # a Formula 1 venue: its land, sky-line, buildings and trees (scenery.py, envs.py)
+        g = dict(P=P, T=T, RGT=RGT, ZC=ZC, N=N, DS=DS, GAP=GAP, K=K, K_WIDE=K_WIDE, START_I=START_I, HAS_PIT=HAS_PIT, PIT=PIT, CI=CI,
+                 sides={-1: side_offsets(-1), 1: side_offsets(1)})
+        venue, counts = scenery.build(CID, env, g)
+        print(f'{CID}: scenery {venue.soup.count()} faces + terrain {venue.terrain_faces} quads; {counts}')
 
     # Track_Centreline: loose edges round the middle of the road, floating 0.5 m over it
     cl_verts = [(P[i, 0], P[i, 1], ZC[i] + 0.5) for i in range(N)]
@@ -293,7 +302,7 @@ def build():
 def export():
     os.makedirs(OUT, exist_ok=True)
     glb = os.path.join(OUT, CID + '.glb')
-    bpy.ops.export_scene.gltf(filepath=glb, export_format='GLB', use_mesh_edges=True)
+    bpy.ops.export_scene.gltf(filepath=glb, export_format='GLB', use_mesh_edges=True, export_extras=True)
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, CID + '.blend'))
     settings = {
         'name': CI['name'], 'layout': CI['layout'], 'country': CI['country'], 'city': CI['city'],
@@ -308,6 +317,8 @@ def export():
     }
     if CI['street']:
         settings['type'] = 'street'
+    if envs.ENVS.get(CID):
+        settings.update(envs.ENVS[CID].get('settings', {}))
     with open(os.path.join(OUT, CID + '.json'), 'w', encoding='utf-8') as f:
         json.dump(settings, f, indent=2)
         f.write('\n')

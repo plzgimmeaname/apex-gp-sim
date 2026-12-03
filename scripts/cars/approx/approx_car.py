@@ -23,6 +23,11 @@ S = dict(specs.C[CID])
 TEAM = os.environ.get('APEX_TEAM')
 if TEAM:
     S['paint'], S['accent'] = specs.TEAMS_2007[TEAM]
+LIV = os.environ.get('APEX_LIVERY')  # a livery of specs.L[car] (default: the car's first)
+LV = None
+if CID in specs.L:
+    LV = next(r for r in specs.L[CID] if r['id'] == (LIV or specs.L[CID][0]['id']))
+    S['paint'], S['accent'] = LV['paint'], LV['accent']
 OUT = sys.argv[sys.argv.index('--') + 1]
 
 
@@ -60,7 +65,7 @@ def ring(hw, yb, yt, power, n=16, xc=0.0):
     return np.column_stack([x, y])
 
 
-def loft(m, secs, matname, n=16, power=2.6):
+def loft(m, secs, matname, n=32, power=2.6):
     """secs: (z, hw, ybottom, ytop[, xc]) from front to back; capped"""
     rings = []
     for sc in secs:
@@ -160,6 +165,67 @@ else:  # gt, coupe, wedge, classic
         box(body, sg * W * .3 - .12, sg * W * .3 + .12, deck * .6, deck * .72, zfront - .06, zfront - .01, 'EXT_clearled_security')
     eye = (H * .78, za - .55)
 
+# the livery: face colours by position on the body, then a race-number plate on each side
+if LV:
+    TRI = 'EXT_PAINT_ACCENT'
+    mat(TRI, LV['third'], 0.4); mat('EXT_PLATE', '#f4f4f0', 0.5); mat('EXT_DIGIT', '#101012', 0.6)
+    pats = LV['pat'].split('+')
+    V = np.array(body.v)
+    cen = np.array([0.0, H * 0.4, (zfront + zrear) / 2])
+    for k, (f, mn) in enumerate(zip(body.f, body.m)):
+        if mn != PAINT: continue
+        q = V[list(f)]
+        c = q.mean(0)
+        nrm = np.cross(q[1] - q[0], q[2] - q[0])
+        nrm = nrm / (np.linalg.norm(nrm) + 1e-9)
+        if np.dot(nrm, c - cen) < 0: nrm = -nrm
+        x, y, z = c
+        inside = zrear + 0.2 < z < zfront - 0.1
+        new = mn
+        if 'stripe' in pats and inside and nrm[1] > 0.3:
+            if abs(x) < W * 0.075: new = ACC
+            elif abs(x) < W * 0.14: new = TRI
+        if 'side' in pats and inside and abs(nrm[0]) > 0.7 and H * 0.3 < y < H * 0.46: new = ACC
+        if 'duo' in pats and y < H * 0.34 and abs(nrm[1]) < 0.8 and inside: new = ACC
+        if 'nose' in pats and z > zfront - 0.17 * L and mn == PAINT: new = ACC
+        if 'roof' in pats and nrm[1] > 0.55 and y > H * 0.9: new = ACC
+        body.m[k] = new
+    # where the flank is, for the plates: the widest the body gets near a height and a place along it
+    if kind == 'open':
+        zc, yc, pr = zf - 1.35, 0.2, 0.16
+    elif kind == 'proto':
+        zc, yc, pr = zf - 1.35, d * 0.5, 0.2
+    else:
+        zc, yc, pr = (za + zb) / 2 + 0.2, S['deck'] * H * 0.5, 0.23
+    near = V[(np.abs(V[:, 2] - zc) < 1.3) & (np.abs(V[:, 1] - yc) < 0.2)]
+    xs = float(np.abs(near[:, 0]).max()) if len(near) else W * 0.45
+    SEG = {'0': 'abcdef', '1': 'bc', '2': 'abged', '3': 'abgcd', '4': 'fgbc', '5': 'afgcd', '6': 'afgedc', '7': 'abc', '8': 'abcdefg', '9': 'abcdfg'}
+    num = str(LV['num'])
+    dh, dw, st = pr * 1.15, pr * 0.62, pr * 0.16
+    total = len(num) * dw + (len(num) - 1) * st
+    for side in (1, -1):  # +1: the car's left (x > 0)
+        xo = side * (xs + 0.004)
+        # the plate: a disc about the X axis
+        a = np.linspace(0, 2 * np.pi, 20, endpoint=False)
+        ring_pts = [(xo + side * 0.012 * j, yc + pr * np.sin(t), zc + pr * np.cos(t)) for j in (0, 1) for t in a]
+        faces = [(i, (i + 1) % 20, 20 + (i + 1) % 20, 20 + i) for i in range(20)] + [tuple(range(20, 40))]
+        body.add(ring_pts, faces, 'EXT_PLATE')
+        sgn = -1 if side > 0 else 1  # reading left to right runs toward -z on the left side
+        for di, ch in enumerate(num):
+            u0 = di * (dw + st) - total / 2
+            def seg(u, v, du, dv):
+                za_, zb_ = zc + sgn * (u0 + u), zc + sgn * (u0 + u + du)
+                box(body, min(xo + side * 0.012, xo + side * 0.02), max(xo + side * 0.012, xo + side * 0.02), yc - dh / 2 + v, yc - dh / 2 + v + dv,
+                    min(za_, zb_), max(za_, zb_), 'EXT_DIGIT')
+            for g_ in SEG[ch]:
+                if g_ == 'a': seg(0, dh - st, dw, st)
+                elif g_ == 'd': seg(0, 0, dw, st)
+                elif g_ == 'g': seg(0, dh / 2 - st / 2, dw, st)
+                elif g_ == 'f': seg(0, dh / 2, st, dh / 2)
+                elif g_ == 'b': seg(dw - st, dh / 2, st, dh / 2)
+                elif g_ == 'e': seg(0, 0, st, dh / 2)
+                elif g_ == 'c': seg(dw - st, 0, st, dh / 2)
+
 # the wheels: a lathe about the axle, rim and tyre apart
 def wheel_meshes(r, hw):
     rim, tyre = Mesh(), Mesh()
@@ -198,7 +264,10 @@ def empty(name, loc=(0, 0, 0), parent=None):
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 for k in list(MATS): MATS.pop(k)
-for nm, (hexc, ro, me) in {PAINT: (S['paint'], .35, 0), ACC: (S['accent'], .4, 0), GLASS: ('#1a2630', .08, 0), CARB: ('#101012', .5, 0), 'EXT_RIM': ('#9aa0a8', .3, .8),
+_extra = {}
+if LV:
+    _extra = {'EXT_PAINT_ACCENT': (LV['third'], .4, 0), 'EXT_PLATE': ('#f4f4f0', .5, 0), 'EXT_DIGIT': ('#101012', .6, 0)}
+for nm, (hexc, ro, me) in {**_extra, PAINT: (S['paint'], .35, 0), ACC: (S['accent'], .4, 0), GLASS: ('#1a2630', .08, 0), CARB: ('#101012', .5, 0), 'EXT_RIM': ('#9aa0a8', .3, .8),
                            'EXT_TYRE': ('#161616', .9, 0), 'INT_cockpit': ('#15161a', .8, 0), 'EXT_clearled_security': ('#f4f4f0', .2, 0)}.items():
     mat(nm, hexc, ro, me)
 car = empty('CAR')
@@ -232,7 +301,7 @@ ex = {
     },
     'helmet': {'pos': [0, round(ey + .01, 3), round(ez - .05, 3)]},
     'liveryMask': False,
-    'source': {'title': S['id'] + ' (approximate model)', 'author': 'Apex GP Sim', 'url': 'https://github.com/plzgimmeaname/apex-gp-sim',
+    'source': {'title': S['id'] + ' (approximate model' + (', ' + LV['name'] + ' livery' if LV else '') + ')', 'author': 'Apex GP Sim', 'url': 'https://github.com/plzgimmeaname/apex-gp-sim',
                'license': 'AGPL-3.0-or-later', 'changes': 'Low-poly stand-in generated by scripts/cars/approx/approx_car.py from the car\'s wheelbase, track and tyre sizes.'},
 }
 for n in j['nodes']:

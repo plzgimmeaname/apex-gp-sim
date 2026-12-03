@@ -780,7 +780,8 @@
       "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
     "type": "street",
-    "quality": "original"
+    "quality": "original",
+    "defaultTimeOfDay": "night"
   },
   {
     "id": "jeddah",
@@ -802,6 +803,7 @@
       "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
     "type": "street",
-    "quality": "original"
+    "quality": "original",
+    "defaultTimeOfDay": "night"
   }
 ]
