@@ -1015,6 +1015,7 @@ export const HomeHub: React.FC<{ data: HomeData }> = ({ data: built }) => {
                   </ul>
                   <div className="flex flex-wrap gap-x-6 gap-y-3 text-[14px]">
                     {[
+                      ["Tutorial", withBasePath("/tutorial")],
                       [tx("tabs.circuits"), withBasePath("/circuits")],
                       [tx("tabs.cars"), withBasePath("/cars")],
                       [tx("about.links.download"), withBasePath("/download")],
@@ -1063,6 +1064,7 @@ export const HomeHub: React.FC<{ data: HomeData }> = ({ data: built }) => {
                 // Spanish, Portuguese). They stay in the page for search engines
                 [tx("about.links.faq"), DOCS_FAQ_URL, true, "max-[1366px]:hidden"],
                 [tx("about.links.controls"), DOCS_CONTROLS_URL, true, "max-[1366px]:hidden"],
+                ["Tutorial", withBasePath("/tutorial"), false, "max-[1366px]:hidden"],
                 [tx("tabs.circuits"), withBasePath("/circuits"), false, "max-[1600px]:hidden"],
                 [tx("tabs.cars"), withBasePath("/cars"), false, "max-[1600px]:hidden"],
                 [td("signingPolicy"), RELEASE_LINKS.codeSigningPolicyUrl, true, ""],
