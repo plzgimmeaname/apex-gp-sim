@@ -1909,6 +1909,18 @@ export const LibreCorsaSimulator: React.FC<LibreCorsaSimulatorProps> = ({ trackI
       // Saved at once: the stored copy is gone, so a second run of this effect must read them from the save
       savePlayerSettings(loaded);
     }
+    // This port starts everyone on the most forgiving setup, once: strong traction control and ABS (assisted) and casual
+    // realism (warm tyres, no wear, milder wet), so the open-wheelers don't snap or wash wide at the first corner. It is the
+    // player's to change in Settings (Driving) and is never applied again
+    try {
+      if (!localStorage.getItem("apexgp.easyDefaults.v1")) {
+        loaded = { ...loaded, assistPreset: "assisted", realism: "casual" };
+        localStorage.setItem("apexgp.easyDefaults.v1", "1");
+        savePlayerSettings(loaded);
+      }
+    } catch {
+      /* storage can be off: the game's own defaults stay */
+    }
     setSettings(loaded);
     setOnboarded(loadOnboarded());
     setInviteRoom(roomFromUrl());
