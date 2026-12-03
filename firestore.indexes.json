@@ -1,0 +1,7 @@
+{
+  "indexes": [
+    { "collectionGroup": "laps", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "trackId", "order": "ASCENDING" }, { "fieldPath": "timeMs", "order": "ASCENDING" } ] },
+    { "collectionGroup": "laps", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "trackId", "order": "ASCENDING" }, { "fieldPath": "vehicle", "order": "ASCENDING" }, { "fieldPath": "timeMs", "order": "ASCENDING" } ] }
+  ],
+  "fieldOverrides": []
+}

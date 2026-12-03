@@ -1,0 +1,36 @@
+rules_version = '2';
+
+// Lap times for Apex GP Sim (src/lib/firebase/laps.ts). Anyone may read the boards. A signed-in browser (anonymous
+// sign-in) may create its own best for a circuit and car, and may only replace it with a faster one; nothing is ever
+// deleted from the client. Document id: <circuit>__<car>__<uid>.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function shape(d) {
+      return d.keys().hasOnly(['trackId', 'vehicle', 'uid', 'driver', 'timeMs', 's1', 's2', 's3', 'createdAt'])
+        && d.trackId is string && d.trackId.size() > 0 && d.trackId.size() <= 64
+        && d.vehicle is string && d.vehicle.size() > 0 && d.vehicle.size() <= 64
+        && d.driver is string && d.driver.size() > 0 && d.driver.size() <= 24
+        && d.timeMs is int && d.timeMs >= 15000 && d.timeMs <= 1800000
+        && d.s1 is int && d.s2 is int && d.s3 is int
+        && d.s1 >= 0 && d.s2 >= 0 && d.s3 >= 0
+        && d.createdAt == request.time;
+    }
+
+    match /laps/{lapId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && shape(request.resource.data)
+        && request.resource.data.uid == request.auth.uid
+        && lapId == request.resource.data.trackId + '__' + request.resource.data.vehicle + '__' + request.auth.uid;
+      allow update: if signedIn()
+        && shape(request.resource.data)
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.trackId == resource.data.trackId
+        && request.resource.data.vehicle == resource.data.vehicle
+        && request.resource.data.timeMs < resource.data.timeMs;
+      allow delete: if false;
+    }
+  }
+}

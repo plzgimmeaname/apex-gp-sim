@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { withBasePath } from "@/lib/base-path";
 import { LEAD, READ, SiteIntro, SitePage, SiteSection, TEXT_LINK } from "@/components/home/SitePage";
 import { DOCS_CONTROLS_URL, DOCS_FAQ_URL, SITE_NAME, UPSTREAM_SITE_URL } from "@/lib/site";
 
@@ -48,6 +49,18 @@ export default function TutorialPage() {
           , so everything below works the way the original does.
         </p>
       </SiteIntro>
+
+      <SiteSection id="live" title="Learn by driving: the live tutorial">
+        <p className={READ}>
+          The quickest way to learn is in the game. The live tutorial runs on a real lap, gives you one lesson at a time,
+          watches what you do and moves on when you have done it: throttle, steering, braking, the racing line, braking
+          zones, apex and exit, track limits, tyres, gears, the pits and a clean lap. It tells you what is going wrong as it
+          happens.
+        </p>
+        <p className={READ}>
+          <a href={withBasePath("/play?tutorial=1&car=lc26&track=rwanda_official_short")} className={TEXT_LINK}>Start the live tutorial</a>, then choose <strong>Drive</strong>.
+        </p>
+      </SiteSection>
 
       <SiteSection id="start" title="1. Start a session">
         <ol className={LIST.replace("list-disc", "list-decimal")}>

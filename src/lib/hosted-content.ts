@@ -8,7 +8,12 @@
 export const HOSTED_CONTENT = process.env.NEXT_PUBLIC_HOSTED_CONTENT === "1";
 
 /** The cars in the repository: both F1 prototypes ship with their models and sound banks */
-export const REPO_CAR_IDS: ReadonlySet<string> = new Set(["lc26", "lc25"]);
+export const REPO_CAR_IDS: ReadonlySet<string> = new Set([
+  "lc26", "lc25",
+  // approximate stand-ins (src/lib/cars/approx-cars.ts)
+  "f1-2007", "amg-gt3", "bmw-m4-gt3", "mtr-496r", "lc-lmdh", "liana", "nissan-r33-jgtc", "nissan-r32-jtcc",
+  "bmw-m1-procar", "vw-scirocco-gtx", "chaparral-2d", "chaparral-2d-67", "porsche-934-rsr",
+]);
 
 /** The circuits in the repository: RISE Motordrome, and approximate layouts of the hosted ones (scripts/tracks/approx) */
 export const REPO_TRACK_IDS: ReadonlySet<string> = new Set([

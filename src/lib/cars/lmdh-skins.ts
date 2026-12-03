@@ -8,7 +8,7 @@ import type { CarSkin } from "./car-registry";
 export const LC_LMDH_SKINS: readonly CarSkin[] = [
   {
     id: "lmdh_factory_01",
-    name: "#01 LibreCorsa Factory",
+    name: "#01 Apex GP Factory",
     swatch: ["#eef2f6", "#00b3cc", "#12161e"],
     useModelPaint: true,
   },

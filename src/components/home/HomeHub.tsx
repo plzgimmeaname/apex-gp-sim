@@ -1016,6 +1016,7 @@ export const HomeHub: React.FC<{ data: HomeData }> = ({ data: built }) => {
                   <div className="flex flex-wrap gap-x-6 gap-y-3 text-[14px]">
                     {[
                       ["Tutorial", withBasePath("/tutorial")],
+                      ["Leaderboard", withBasePath("/leaderboard")],
                       [tx("tabs.circuits"), withBasePath("/circuits")],
                       [tx("tabs.cars"), withBasePath("/cars")],
                       [tx("about.links.download"), withBasePath("/download")],

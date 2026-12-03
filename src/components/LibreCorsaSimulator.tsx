@@ -83,6 +83,9 @@ import { getTrackInfo, LISTED_TRACKS, trackDefaultTimeOfDay, TRACKS } from "@/li
 import { roomTrackStatus } from "@/lib/mods/room-content";
 import { requestShellSync } from "@/lib/service-worker";
 import { F1TelemetryHud } from "@/components/F1TelemetryHud";
+import { firebaseEnabled } from "@/lib/firebase/config";
+import { submitFirebaseLap } from "@/lib/firebase/laps";
+import { LiveTutorial } from "@/components/tutorial/LiveTutorial";
 import { roomFromUrl } from "@/lib/net/invite-room";
 import { CAMERA_MODES, DEFAULT_DRIVING_CAMERA, nextCameraMode } from "@/lib/render/camera-modes";
 import { clampTyreSetup, saveTyreSetup } from "@/lib/sim/tyre-setup";
@@ -1344,6 +1347,15 @@ export const LibreCorsaSimulator: React.FC<LibreCorsaSimulatorProps> = ({ trackI
     [session, refreshLeaderboard, postLapAs]
   );
   useEffect(() => session?.onLapCompleted(onLapCompleted), [session, onLapCompleted]);
+  // Firebase lap times (src/lib/firebase, docs/FIREBASE.md): a valid, unassisted-by-autopilot lap goes up when it is configured
+  useEffect(
+    () =>
+      session?.onLapCompleted((summary, rec) => {
+        if (!firebaseEnabled() || !summary.valid || summary.autopilot || !lapGoesOnBoards(rec)) return;
+        void submitFirebaseLap({ ...rec, driverName: settingsRef.current.profile.name || rec.driverName });
+      }),
+    [session],
+  );
 
   /**
    * Uploads the shown lap: by hand with automatic posting off, or again after an upload failed. `driver`: the name
@@ -1681,6 +1693,11 @@ export const LibreCorsaSimulator: React.FC<LibreCorsaSimulatorProps> = ({ trackI
   const [settingsOpen, setSettingsOpen] = useState<{ from: "title" | "pause"; category?: SettingsCategory; tab?: string } | null>(null);
   // Settings > Display > HUD > Edit layout: the live HUD's layout editor stands in for Settings until Done or Cancel
   const [hudEditing, setHudEditing] = useState(false);
+  /** The live tutorial (components/tutorial): opened by ?tutorial=1, closed for the session once finished or dismissed */
+  const [tutorialOn, setTutorialOn] = useState(false);
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("tutorial") === "1") setTutorialOn(true);
+  }, []);
   useEffect(() => {
     if (phase !== "title" && phase !== "driving") setHudEditing(false);
   }, [phase]);
@@ -2717,6 +2734,8 @@ export const LibreCorsaSimulator: React.FC<LibreCorsaSimulatorProps> = ({ trackI
           cameraButton={settings.padButtons.camera}
         />
       ) : null}
+
+      {tutorialOn ? <LiveTutorial session={session} phase={phase} onClose={() => setTutorialOn(false)} /> : null}
 
       {phase === "driving" || hudEditing ? (
         <F1TelemetryHud

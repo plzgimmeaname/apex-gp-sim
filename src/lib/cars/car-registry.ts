@@ -13,6 +13,7 @@ import { BMW_M1_PROCAR_SOUND } from "@/lib/sim/classic/BmwM1ProcarSim";
 import { PORSCHE_934_RSR_SOUND } from "@/lib/sim/classic/Porsche934RsrSim";
 import { VW_SCIROCCO_SOUND } from "@/lib/sim/road/VwSciroccoSim";
 import { CHAPARRAL_2D_67_SOUND, CHAPARRAL_2D_SOUND } from "@/lib/sim/classic/Chaparral2dSim";
+import { approxCar } from "./approx-cars";
 import { F12007_SOUND } from "@/lib/sim/f1-2007/F12007Sim";
 import { NISSAN_R32_SKINS, NISSAN_R33_SKINS } from "./classic-skins";
 import { BMW_M1_PROCAR_SKINS, PORSCHE_934_RSR_SKINS, VW_SCIROCCO_SKINS } from "./pfalzdriver-skins";
@@ -367,7 +368,7 @@ export const CAR_CLASSES: readonly CarClass[] = [
 const SAGATRON_GT_TYRES = { author: "sagatron918", url: "https://www.paypal.me/SagarNaikB" };
 
 /** Every car the game knows, whether or not this copy has its files (`hosted-content.ts`) */
-const BUILT_IN_CARS: readonly CarDefinition[] = [
+const RAW_BUILT_IN_CARS: readonly CarDefinition[] = [
   {
     id: "lc26",
     classId: "f1",
@@ -646,6 +647,9 @@ const BUILT_IN_CARS: readonly CarDefinition[] = [
     sound: PORSCHE_934_RSR_SOUND,
   },
 ];
+
+/** The same cars, the hosted-only ones as this port's approximate stand-ins (approx-cars.ts) */
+const BUILT_IN_CARS: readonly CarDefinition[] = RAW_BUILT_IN_CARS.map(approxCar);
 
 /** The game's own car ids, whether or not this copy lists them: what a mod package's liveries and cars may name */
 export const BUILT_IN_CAR_IDS: ReadonlySet<string> = new Set(BUILT_IN_CARS.map((c) => c.id));
