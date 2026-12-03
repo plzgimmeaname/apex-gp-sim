@@ -291,7 +291,7 @@ def main():
     args = ap.parse_args()
     if not re.fullmatch(r'[a-z0-9_]+', args.id):
         raise SystemExit('the id is lower case letters, digits and _ (it names the folder and the URL)')
-    if args.id in pat.AC_TRACKS or args.id.startswith('rwanda_official'):
+    if (args.id in pat.AC_TRACKS and not os.environ.get('APEX_APPROX')) or args.id.startswith('rwanda_official'):
         raise SystemExit(f'{args.id} is taken by a circuit the game already has')
 
     settings = args.settings or os.path.splitext(args.glb)[0] + '.json'

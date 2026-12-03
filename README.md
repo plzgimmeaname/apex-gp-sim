@@ -10,7 +10,8 @@ This is a fork of [librecorsa/librecorsa](https://github.com/librecorsa/librecor
 
 - **Renamed and re-logoed** (`src/lib/site.ts`, `src/components/ui/LibreCorsaLogo.tsx`, `public/branding/`). The code keeps its original structure, file names and history.
 - **Built as a static site for GitHub Pages** (`.github/workflows/pages.yml`, `NEXT_PUBLIC_BASE_PATH=/apex-gp-sim`). LibreCorsa's own Cloudflare workflows are disabled.
-- **Only what the repository carries is playable**: RISE Motordrome (both layouts) with the LC26 and LC25 prototypes. LibreCorsa's other cars and circuits are hosted only on librecorsa.org and are not part of the repository or its licence.
+- **Circuits:** RISE Motordrome (both layouts) is LibreCorsa's own. For every other circuit LibreCorsa hosts, this port has an **approximate layout of our own**: the real name, lap length, corner count and direction, drawn from memory as a corner sequence (`scripts/tracks/approx/layouts.py`), modelled in Blender and built with LibreCorsa's own pipeline (`scripts/tracks/approx/approx_circuit.py`). They are **not** the accurate scans and models on librecorsa.org, whose authors' work isn't in this repository, and they're credited to this project as approximations. 35 of the 37 circuits are rebuilt; the two hill climbs (Borgloh, Goodwood) aren't, because LibreCorsa's Blender builder supports closed circuits only. Racing lines are minimum-curvature lines, not the lap-time-optimised ones.
+- **Cars:** only the LC26 and LC25 prototypes, which are in the repository. The other cars are hosted-only and aren't recreated.
 - **No online services.** The Cloudflare Worker that runs accounts, lap boards, open races and rooms isn't deployed, so those features are off. Local lap times, ghosts, replays, AI races, career and setups work in your browser.
 - The original README is kept as [README.upstream.md](README.upstream.md).
 

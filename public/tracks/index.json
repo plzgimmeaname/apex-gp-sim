@@ -29,19 +29,20 @@
     "layout": "Grand Prix layout",
     "country": "Thailand",
     "city": "Buriram",
-    "lengthM": 4569.28,
+    "lengthM": 4568.86,
     "turns": 10,
     "direction": "clockwise",
     "dataUrl": "/tracks/chang/track_data.json",
     "credit": {
-      "title": "Chang International Circuit",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/chang-international-circuit.20997/",
+      "title": "Chang International Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/chang-international-circuit.20997/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "okayama",
@@ -49,19 +50,20 @@
     "layout": "Grand Prix layout",
     "country": "Japan",
     "city": "Mimasaka, Okayama",
-    "lengthM": 3710.41,
+    "lengthM": 3709.94,
     "turns": 12,
     "direction": "clockwise",
     "dataUrl": "/tracks/okayama/track_data.json",
     "credit": {
-      "title": "Okayama International Circuit",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/",
+      "title": "Okayama International Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "okayama_piper",
@@ -69,19 +71,20 @@
     "layout": "Piper course",
     "country": "Japan",
     "city": "Mimasaka, Okayama",
-    "lengthM": 1966.13,
+    "lengthM": 1965.61,
     "turns": 7,
     "direction": "clockwise",
     "dataUrl": "/tracks/okayama_piper/track_data.json",
     "credit": {
-      "title": "Okayama International Circuit",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/",
+      "title": "Okayama International Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "okayama_drift",
@@ -89,79 +92,83 @@
     "layout": "Formula Drift layout",
     "country": "Japan",
     "city": "Mimasaka, Okayama",
-    "lengthM": 1965.44,
+    "lengthM": 1965.1,
     "turns": 7,
     "direction": "clockwise",
     "dataUrl": "/tracks/okayama_drift/track_data.json",
     "credit": {
-      "title": "Okayama International Circuit",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/",
+      "title": "Okayama International Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/okayama-international-circuit.15846/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "spielberg",
     "name": "Red Bull Ring",
     "layout": "Grand Prix layout",
     "country": "Austria",
-    "city": "Spielberg, Styria",
-    "lengthM": 4314.25,
+    "city": "Spielberg",
+    "lengthM": 4314.06,
     "turns": 8,
     "direction": "clockwise",
     "dataUrl": "/tracks/spielberg/track_data.json",
     "credit": {
-      "title": "Spielberg (Red Bull Ring)",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/spielberg.6437/",
+      "title": "Red Bull Ring (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/spielberg.6437/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "spielberg_south",
     "name": "Red Bull Ring",
     "layout": "South course",
     "country": "Austria",
-    "city": "Spielberg, Styria",
-    "lengthM": 2335.8,
+    "city": "Spielberg",
+    "lengthM": 2335.72,
     "turns": 6,
     "direction": "clockwise",
     "dataUrl": "/tracks/spielberg_south/track_data.json",
     "credit": {
-      "title": "Spielberg (Red Bull Ring)",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/spielberg.6437/",
+      "title": "Red Bull Ring (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/spielberg.6437/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "spielberg_inner",
     "name": "Red Bull Ring",
     "layout": "Inner skill course",
     "country": "Austria",
-    "city": "Spielberg, Styria",
-    "lengthM": 931.91,
+    "city": "Spielberg",
+    "lengthM": 925.91,
     "turns": 13,
     "direction": "clockwise",
     "dataUrl": "/tracks/spielberg_inner/track_data.json",
     "credit": {
-      "title": "Spielberg (Red Bull Ring)",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/spielberg.6437/",
+      "title": "Red Bull Ring (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/spielberg.6437/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "monaco",
@@ -169,121 +176,126 @@
     "layout": "Grand Prix layout",
     "country": "Monaco",
     "city": "Monte Carlo",
-    "lengthM": 3309.26,
+    "lengthM": 3307.47,
     "turns": 17,
     "direction": "clockwise",
     "dataUrl": "/tracks/monaco/track_data.json",
     "credit": {
-      "title": "Monaco",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/monaco.3340/",
+      "title": "Circuit de Monaco (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/monaco.3340/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
     "type": "street",
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "dunsfold",
     "name": "Dunsfold Aerodrome",
     "layout": "Full lap",
     "country": "United Kingdom",
-    "city": "Dunsfold, Surrey",
-    "lengthM": 2879.85,
+    "city": "Dunsfold",
+    "lengthM": 2879.72,
     "turns": 9,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/dunsfold/track_data.json",
     "credit": {
-      "title": "Dunsfold Aerodrome",
-      "author": "ACU",
-      "url": "https://assettocorsa.club/",
+      "title": "Dunsfold Aerodrome (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "AC conversion v1.01, 2015",
-      "licenseUrl": "https://assettocorsa.club/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "istanbul_park",
     "name": "Istanbul Park",
     "layout": "Grand Prix layout",
     "country": "Turkey",
-    "city": "Tuzla, Istanbul",
-    "lengthM": 5318.57,
+    "city": "Istanbul",
+    "lengthM": 5318.37,
     "turns": 14,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/istanbul_park/track_data.json",
     "credit": {
-      "title": "Intercity Istanbul Park",
-      "author": "Enver Bozkaya (SRTR)",
-      "authorUrl": "https://www.enverbozkaya.com/",
-      "url": "http://www.simracerstr.net/forum/viewtopic.php?t=903",
+      "title": "Istanbul Park (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "http://www.simracerstr.net/forum/viewtopic.php?t=903"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "oschersleben",
     "name": "Motorsport Arena Oschersleben",
     "layout": "Grand Prix layout",
     "country": "Germany",
-    "city": "Oschersleben, Saxony-Anhalt",
-    "lengthM": 3686.26,
+    "city": "Oschersleben",
+    "lengthM": 3685.88,
     "turns": 14,
     "direction": "clockwise",
     "dataUrl": "/tracks/oschersleben/track_data.json",
     "credit": {
-      "title": "Oschersleben",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/oschersleben.4549/",
+      "title": "Motorsport Arena Oschersleben (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/oschersleben.4549/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "grobnik",
     "name": "Automotodrom Grobnik",
     "layout": "Full circuit",
     "country": "Croatia",
-    "city": "Rijeka",
-    "lengthM": 4166.78,
+    "city": "Grobnik",
+    "lengthM": 4166.08,
     "turns": 15,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/grobnik/track_data.json",
     "credit": {
-      "title": "Automotodrom Grobnik",
-      "author": "Mitja Bonca",
-      "url": "https://www.overtake.gg/downloads/automotodrom-grobnik.4835/",
+      "title": "Automotodrom Grobnik (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/automotodrom-grobnik.4835/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "barbagallo",
     "name": "Barbagallo Raceway",
     "layout": "Long circuit",
     "country": "Australia",
-    "city": "Wanneroo, Western Australia",
-    "lengthM": 2393.72,
+    "city": "Wellard, Perth",
+    "lengthM": 2393.57,
     "turns": 7,
     "direction": "clockwise",
     "dataUrl": "/tracks/barbagallo/track_data.json",
     "credit": {
-      "title": "Barbagallo Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/barbagallo-raceway.4407/",
+      "title": "Barbagallo Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/barbagallo-raceway.4407/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir",
@@ -291,19 +303,20 @@
     "layout": "Full course",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 5251.48,
+    "lengthM": 5251.37,
     "turns": 17,
     "direction": "clockwise",
     "dataUrl": "/tracks/vir/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "le_mans_82",
@@ -311,80 +324,84 @@
     "layout": "Full circuit",
     "country": "France",
     "city": "Le Mans",
-    "lengthM": 13646.33,
+    "lengthM": 13646.21,
     "turns": 17,
     "direction": "clockwise",
     "dataUrl": "/tracks/le_mans_82/track_data.json",
     "credit": {
-      "title": "Le Mans 1982",
-      "author": "gunnar333",
-      "url": "https://www.overtake.gg/downloads/le-mans-1982.52192/",
+      "title": "Circuit de la Sarthe 1982 (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/le-mans-1982.52192/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "sachsenring",
     "name": "Sachsenring",
     "layout": "Grand Prix layout",
     "country": "Germany",
-    "city": "Hohenstein-Ernstthal, Saxony",
-    "lengthM": 3655.88,
+    "city": "Hohenstein-Ernstthal",
+    "lengthM": 3655.46,
     "turns": 11,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/sachsenring/track_data.json",
     "credit": {
-      "title": "Sachsenring 2022",
-      "author": "gunnar333",
-      "url": "https://www.overtake.gg/downloads/sachsenring-2022.41511/",
+      "title": "Sachsenring (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/sachsenring-2022.41511/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "sachsenring_short",
     "name": "Sachsenring",
     "layout": "Short course",
     "country": "Germany",
-    "city": "Hohenstein-Ernstthal, Saxony",
+    "city": "Hohenstein-Ernstthal",
     "lengthM": 1520.29,
     "turns": 3,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/sachsenring_short/track_data.json",
     "credit": {
-      "title": "Sachsenring 2022",
-      "author": "gunnar333",
-      "url": "https://www.overtake.gg/downloads/sachsenring-2022.41511/",
+      "title": "Sachsenring (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/sachsenring-2022.41511/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "norisring",
     "name": "Norisring",
     "layout": "Street circuit",
     "country": "Germany",
-    "city": "Nuremberg, Bavaria",
-    "lengthM": 2157.33,
+    "city": "Nuremberg",
+    "lengthM": 2156.46,
     "turns": 6,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/norisring/track_data.json",
     "credit": {
-      "title": "Norisring 2009",
-      "author": "gunnar333",
-      "url": "https://www.overtake.gg/downloads/norisring-2009.27646/",
+      "title": "Norisring (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/norisring-2009.27646/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
     "type": "street",
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "borgloh",
@@ -405,7 +422,7 @@
       "licenseUrl": "https://www.overtake.gg/downloads/borgloh-2024.18393/"
     },
     "type": "hillclimb",
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "goodwood",
@@ -426,7 +443,7 @@
       "licenseUrl": "https://www.overtake.gg/downloads/goodwood-festival-of-speed-2017.26839/"
     },
     "type": "hillclimb",
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir_north",
@@ -434,19 +451,20 @@
     "layout": "North course",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 3659.61,
+    "lengthM": 3659.71,
     "turns": 17,
     "direction": "clockwise",
     "dataUrl": "/tracks/vir_north/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir_south",
@@ -454,19 +472,20 @@
     "layout": "South course",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 2610.3,
+    "lengthM": 2610.4,
     "turns": 8,
     "direction": "clockwise",
     "dataUrl": "/tracks/vir_south/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir_grand_east",
@@ -474,19 +493,20 @@
     "layout": "Grand East course",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 6456.36,
+    "lengthM": 6456.07,
     "turns": 26,
     "direction": "clockwise",
     "dataUrl": "/tracks/vir_grand_east/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir_grand_west",
@@ -494,19 +514,20 @@
     "layout": "Grand West course",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 6635.02,
+    "lengthM": 6634.71,
     "turns": 28,
     "direction": "clockwise",
     "dataUrl": "/tracks/vir_grand_west/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir_patriot",
@@ -514,19 +535,20 @@
     "layout": "Patriot course",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 1571.08,
+    "lengthM": 1570.03,
     "turns": 13,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/vir_patriot/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "vir_patriot_reverse",
@@ -534,19 +556,20 @@
     "layout": "Patriot course reversed",
     "country": "United States",
     "city": "Alton, Virginia",
-    "lengthM": 1571.38,
+    "lengthM": 1569.87,
     "turns": 13,
     "direction": "clockwise",
     "dataUrl": "/tracks/vir_patriot_reverse/track_data.json",
     "credit": {
-      "title": "Virginia International Raceway",
-      "author": "dazzyb2k3",
-      "url": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/",
+      "title": "Virginia International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/virginia-international-raceway.11892/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "bridgehampton",
@@ -554,41 +577,41 @@
     "layout": "Full circuit",
     "country": "United States",
     "city": "Bridgehampton, New York",
-    "lengthM": 4540.22,
+    "lengthM": 4540.16,
     "turns": 11,
     "direction": "clockwise",
     "dataUrl": "/tracks/bridgehampton/track_data.json",
     "credit": {
-      "title": "Bridgehampton Race Circuit",
-      "author": "LilSki",
-      "authorUrl": "https://www.overtake.gg/members/lilski.218202/",
-      "url": "https://www.overtake.gg/downloads/bridgehampton-race-circuit.6604/",
+      "title": "Bridgehampton Race Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/bridgehampton-race-circuit.6604/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "speedvegas",
     "name": "SpeedVegas",
     "layout": "Full circuit",
     "country": "United States",
-    "city": "Las Vegas, Nevada",
-    "lengthM": 1844.41,
+    "city": "Pahrump, Nevada",
+    "lengthM": 1843.44,
     "turns": 10,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/speedvegas/track_data.json",
     "credit": {
-      "title": "SpeedVegas",
-      "author": "Gogol",
-      "authorUrl": "https://www.overtake.gg/members/gogol-the-chaos.153450/",
-      "url": "https://www.overtake.gg/downloads/speedvegas-2025.86996/",
+      "title": "SpeedVegas (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/speedvegas-2025.86996/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "riverside",
@@ -596,20 +619,20 @@
     "layout": "Long course",
     "country": "United States",
     "city": "Riverside, California",
-    "lengthM": 5233.68,
+    "lengthM": 5233.6,
     "turns": 10,
     "direction": "clockwise",
     "dataUrl": "/tracks/riverside/track_data.json",
     "credit": {
-      "title": "Riverside International Raceway",
-      "author": "LilSki",
-      "authorUrl": "https://www.overtake.gg/members/lilski.218202/",
-      "url": "https://www.overtake.gg/downloads/riverside-international-raceway.9492/",
+      "title": "Riverside International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/riverside-international-raceway.9492/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "riverside_short",
@@ -617,20 +640,20 @@
     "layout": "Short course",
     "country": "United States",
     "city": "Riverside, California",
-    "lengthM": 4034.92,
+    "lengthM": 4034.91,
     "turns": 10,
     "direction": "clockwise",
     "dataUrl": "/tracks/riverside_short/track_data.json",
     "credit": {
-      "title": "Riverside International Raceway",
-      "author": "LilSki",
-      "authorUrl": "https://www.overtake.gg/members/lilski.218202/",
-      "url": "https://www.overtake.gg/downloads/riverside-international-raceway.9492/",
+      "title": "Riverside International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/riverside-international-raceway.9492/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "riverside_nascar",
@@ -638,20 +661,20 @@
     "layout": "NASCAR course",
     "country": "United States",
     "city": "Riverside, California",
-    "lengthM": 4153.22,
+    "lengthM": 4153.18,
     "turns": 9,
     "direction": "clockwise",
     "dataUrl": "/tracks/riverside_nascar/track_data.json",
     "credit": {
-      "title": "Riverside International Raceway",
-      "author": "LilSki",
-      "authorUrl": "https://www.overtake.gg/members/lilski.218202/",
-      "url": "https://www.overtake.gg/downloads/riverside-international-raceway.9492/",
+      "title": "Riverside International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/riverside-international-raceway.9492/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "watkins_glen",
@@ -659,20 +682,20 @@
     "layout": "Grand Prix course",
     "country": "United States",
     "city": "Watkins Glen, New York",
-    "lengthM": 5464.23,
+    "lengthM": 5464.2,
     "turns": 14,
     "direction": "clockwise",
     "dataUrl": "/tracks/watkins_glen/track_data.json",
     "credit": {
-      "title": "Watkins Glen International",
-      "author": "LilSki",
-      "authorUrl": "https://www.overtake.gg/members/lilski.218202/",
-      "url": "https://www.overtake.gg/downloads/watkins-glen-international.20204/",
+      "title": "Watkins Glen International (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/watkins-glen-international.20204/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "watkins_glen_short",
@@ -680,20 +703,20 @@
     "layout": "Short course",
     "country": "United States",
     "city": "Watkins Glen, New York",
-    "lengthM": 3931.54,
+    "lengthM": 3931.32,
     "turns": 9,
     "direction": "clockwise",
     "dataUrl": "/tracks/watkins_glen_short/track_data.json",
     "credit": {
-      "title": "Watkins Glen International",
-      "author": "LilSki",
-      "authorUrl": "https://www.overtake.gg/members/lilski.218202/",
-      "url": "https://www.overtake.gg/downloads/watkins-glen-international.20204/",
+      "title": "Watkins Glen International (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/watkins-glen-international.20204/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "willow_springs",
@@ -701,42 +724,41 @@
     "layout": "Big Willow",
     "country": "United States",
     "city": "Rosamond, California",
-    "lengthM": 3940.17,
+    "lengthM": 3940.42,
     "turns": 9,
     "direction": "clockwise",
     "dataUrl": "/tracks/willow_springs/track_data.json",
     "credit": {
-      "title": "Willow Springs - Big Willow",
-      "author": "Nukedrop",
-      "url": "https://www.overtake.gg/downloads/willow-springs-big-willow.32338/",
+      "title": "Willow Springs International Raceway (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/downloads/willow-springs-big-willow.32338/"
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim"
+    "quality": "original"
   },
   {
     "id": "qiddiya",
     "name": "Qiddiya Speed Park",
     "layout": "Grand Prix layout",
     "country": "Saudi Arabia",
-    "city": "Qiddiya, Riyadh",
-    "lengthM": 8156.71,
+    "city": "Qiddiya",
+    "lengthM": 8156.61,
     "turns": 20,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/qiddiya/track_data.json",
     "credit": {
-      "title": "Qiddiya Speed Park",
-      "author": "Maxim555 (circuit) & Zhenix (scenery)",
-      "authorUrl": "https://www.overtake.gg/members/maxim555king.1524527/",
-      "url": "https://www.overtake.gg/members/maxim555king.1524527/",
+      "title": "Qiddiya Speed Park (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.overtake.gg/members/maxim555king.1524527/",
-      "note": "Circuit by Maxim555, scenery by Zhenix (Quaresma) from his F1 25 version. Both used with permission."
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
-    "quality": "sim",
-    "defaultTimeOfDay": "night"
+    "quality": "original"
   },
   {
     "id": "las_vegas",
@@ -744,23 +766,21 @@
     "layout": "Grand Prix layout",
     "country": "United States",
     "city": "Las Vegas, Nevada",
-    "lengthM": 6173.95,
+    "lengthM": 6174.04,
     "turns": 13,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/las_vegas/track_data.json",
     "credit": {
-      "title": "Las Vegas 2023",
-      "author": "Nukedrop",
-      "url": "https://www.patreon.com/cw/nukedrop/",
+      "title": "Las Vegas Strip Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.patreon.com/cw/nukedrop/",
-      "note": "UI by Fanapryde; helicopters by Mascot."
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
     "type": "street",
-    "quality": "sim",
-    "defaultTimeOfDay": "night",
-    "unlisted": true
+    "quality": "original"
   },
   {
     "id": "jeddah",
@@ -768,22 +788,20 @@
     "layout": "Grand Prix layout",
     "country": "Saudi Arabia",
     "city": "Jeddah",
-    "lengthM": 6198.38,
+    "lengthM": 6197.93,
     "turns": 19,
     "direction": "anticlockwise",
     "dataUrl": "/tracks/jeddah/track_data.json",
     "credit": {
-      "title": "Jeddah Corniche Circuit",
-      "author": "Nukedrop",
-      "url": "https://www.patreon.com/cw/nukedrop/",
+      "title": "Jeddah Corniche Circuit (approximate layout)",
+      "author": "Apex GP Sim",
+      "url": "https://github.com/plzgimmeaname/apex-gp-sim",
       "short": null,
-      "license": "Used with permission",
-      "licenseUrl": "https://www.patreon.com/cw/nukedrop/",
-      "note": "Logo, UI and sections by Fanapryde."
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": "https://github.com/plzgimmeaname/apex-gp-sim/blob/main/LICENSE",
+      "note": "The real circuit is a different, accurate model on librecorsa.org (credited there to its author)."
     },
     "type": "street",
-    "quality": "sim",
-    "defaultTimeOfDay": "night",
-    "unlisted": true
+    "quality": "original"
   }
 ]

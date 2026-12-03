@@ -1,0 +1,20 @@
+{
+  "id": "example_circuit",
+  "name": "Example Circuit",
+  "layout": "Test loop",
+  "country": "",
+  "city": "",
+  "lengthM": 1860.43,
+  "turns": 8,
+  "direction": "anticlockwise",
+  "dataUrl": "/tracks/example_circuit/track_data.json",
+  "credit": {
+    "title": "Example circuit",
+    "author": "LibreCorsa",
+    "url": "https://github.com/librecorsa/librecorsa",
+    "short": null,
+    "license": "AGPL-3.0",
+    "licenseUrl": "https://github.com/librecorsa/librecorsa/blob/main/LICENSE"
+  },
+  "quality": "sim"
+}
