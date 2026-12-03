@@ -69,7 +69,7 @@ export type TireCompound = "supersoft" | "soft" | "medium" | "hard" | "intermedi
 /** Every compound, softest first (what a lap, a shared setup or a peer may name; a car offers its own: `carTyreCompounds`) */
 export const TIRE_COMPOUNDS: readonly TireCompound[] = ["supersoft", "soft", "medium", "hard", "intermediate", "wet"];
 
-export type LiveryCategory = "house" | "grid2026" | "retro" | "custom" | "mod";
+export type LiveryCategory = "house" | "grid2026" | "f1teams" | "retro" | "custom" | "mod";
 
 export type F1AtlasCarId = "lc26" | "lc25";
 
@@ -129,6 +129,8 @@ export interface LiveryVisualSpec {
   numberColor?: string;
   /** Exposed woven carbon-fibre intensity (0 = fully painted retro, 1 = heavy 2026 carbon flanks/floor) */
   carbonExposure: number;
+  /** Draw the plain default mark instead of the pattern's own emblem (the F1 Teams colour schemes carry no team crest) */
+  neutralEmblem?: boolean;
   sponsors: LiverySponsorSet;
   /** Multi-colour CSS gradient preview used by the livery picker swatch */
   swatchCss?: string;
@@ -149,6 +151,8 @@ export type BuiltInLiveryId =
   | "grid26_carbon"
   | "grid26_titanium"
   | "grid26_crest"
+  | "f1_ferrari" | "f1_mclaren" | "f1_redbull" | "f1_mercedes" | "f1_aston" | "f1_alpine"
+  | "f1_williams" | "f1_racingbulls" | "f1_haas" | "f1_sauber" | "f1_cadillac"
   | "retro_red_white"
   | "retro_black_gold"
   | "retro_tri_93"

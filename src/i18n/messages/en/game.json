@@ -180,7 +180,7 @@
     "bulbDetailNote": "Idea Contributor: {note}",
     "bulbDetail": "Idea or community contribution",
     "creator": "Creator",
-    "creatorDetail": "Made Apex GP Sim",
+    "creatorDetail": "Made LibreCorsa",
     "supporter": "Supporter",
     "supporterMonthly": "Monthly Supporter",
     "supporterDetail": "Supports Apex GP Sim",
@@ -265,6 +265,7 @@
   },
   "livery": {
     "grid2026": "2026 Grid",
+    "f1teams": "F1 Teams",
     "retro": "Retro",
     "colourChalk": "Chalk",
     "colourCarbon": "Carbon",

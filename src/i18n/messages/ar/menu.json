@@ -499,7 +499,7 @@
     "carModelBy": "{car}: النموذج من تصميم <name>{maker}</name>",
     "carPhysicsBy": "{car}: الفيزياء من إعداد <name>{maker}</name>",
     "carRoleBy": "{car}: {role} من إعداد <name>{maker}</name>",
-    "gameBy": "Apex GP Sim من تطوير <name>{maker}</name>",
+    "gameBy": "LibreCorsa من تطوير <name>{maker}</name>",
     "donateHint": "يمكنك التبرع لهم في أي وقت عبر زر «المصدر» بجانب الحلبة أو السيارة.",
     "readyAnnouncement": "جاهز. اضغط أي مفتاح أو انقر أو المس الشاشة أو اضغط زرًا في وحدة التحكم لدخول الحلبة.",
     "lightsOut": "انطفأت أضواء الانطلاق: جاهز",

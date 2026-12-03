@@ -499,7 +499,7 @@
     "carModelBy": "{car}: 모델 제작 <name>{maker}</name>",
     "carPhysicsBy": "{car}: 물리 제작 <name>{maker}</name>",
     "carRoleBy": "{car}: {role} 제작 <name>{maker}</name>",
-    "gameBy": "Apex GP Sim 제작: <name>{maker}</name>",
+    "gameBy": "LibreCorsa 제작: <name>{maker}</name>",
     "donateHint": "서킷이나 차량 옆의 출처 버튼에서 언제든 제작자를 후원할 수 있습니다.",
     "readyAnnouncement": "준비되었습니다. 아무 키나 누르거나 클릭, 탭 또는 컨트롤러 버튼을 눌러 트랙에 입장하십시오.",
     "lightsOut": "스타트 라이트 소등: 준비 완료",

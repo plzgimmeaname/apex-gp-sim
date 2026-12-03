@@ -87,8 +87,8 @@
     "bothPhysics": "You drove {circuit} by <maker>{circuitMaker}</maker> in the {car}, physics by <maker>{carMaker}</maker>.",
     "close": "Close",
     "thanks": "They make these for free. If you enjoyed the drive, you can thank them directly.",
-    "own": "Apex GP Sim is free and made by one person. If you play often, a monthly coffee keeps the servers running.",
-    "ownButton": "Support Apex GP Sim"
+    "own": "Apex GP Sim is a free port of LibreCorsa, made by Alp Yalay. If you enjoy it, a coffee for the original author keeps LibreCorsa going.",
+    "ownButton": "Support LibreCorsa's author"
   },
   "credits": {
     "intro": "Apex GP Sim is an open-source racing sim that runs in the browser. Drive open-wheelers, GT3 cars, LMDh and other prototypes, road cars, and classics like the Chaparral 2D, Porsche 934 and BMW M1 Procar, on circuits and hill climbs.",
@@ -500,7 +500,7 @@
     "carModelBy": "{car}: model by <name>{maker}</name>",
     "carPhysicsBy": "{car}: physics by <name>{maker}</name>",
     "carRoleBy": "{car}: {role} by <name>{maker}</name>",
-    "gameBy": "Apex GP Sim by <name>{maker}</name>",
+    "gameBy": "LibreCorsa by <name>{maker}</name>",
     "donateHint": "You can donate to them any time from the Source button next to the circuit or car.",
     "readyAnnouncement": "Ready. Press any key, click, tap or press a controller button to enter the track.",
     "lightsOut": "Start lights out: ready",

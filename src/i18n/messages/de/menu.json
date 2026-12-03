@@ -499,7 +499,7 @@
     "carModelBy": "{car}: Modell von <name>{maker}</name>",
     "carPhysicsBy": "{car}: Physik von <name>{maker}</name>",
     "carRoleBy": "{car}: {role} von <name>{maker}</name>",
-    "gameBy": "Apex GP Sim von <name>{maker}</name>",
+    "gameBy": "LibreCorsa von <name>{maker}</name>",
     "donateHint": "Du kannst jederzeit über den Button „Quelle“ neben Strecke oder Auto an sie spenden.",
     "readyAnnouncement": "Bereit. Drücke eine beliebige Taste, klicke, tippe oder drücke einen Controller-Button, um die Strecke zu betreten.",
     "lightsOut": "Startlichter aus: bereit",

@@ -499,7 +499,7 @@
     "carModelBy": "{car}: mô hình của <name>{maker}</name>",
     "carPhysicsBy": "{car}: vật lý của <name>{maker}</name>",
     "carRoleBy": "{car}: {role} của <name>{maker}</name>",
-    "gameBy": "Apex GP Sim của <name>{maker}</name>",
+    "gameBy": "LibreCorsa của <name>{maker}</name>",
     "donateHint": "Bạn có thể ủng hộ họ bất cứ lúc nào từ nút Nguồn bên cạnh đường đua hoặc xe.",
     "readyAnnouncement": "Sẵn sàng. Nhấn phím bất kỳ, nhấp chuột, chạm hoặc nhấn nút tay cầm để ra đường đua.",
     "lightsOut": "Đèn xuất phát đã tắt: sẵn sàng",

@@ -499,7 +499,7 @@
     "carModelBy": "{car}: model <name>{maker}</name>",
     "carPhysicsBy": "{car}: fizik <name>{maker}</name>",
     "carRoleBy": "{car}: {role} · <name>{maker}</name>",
-    "gameBy": "Apex GP Sim · <name>{maker}</name>",
+    "gameBy": "LibreCorsa · <name>{maker}</name>",
     "donateHint": "Yapımcılara, pistin veya aracın yanındaki Kaynak düğmesinden dilediğin zaman bağış yapabilirsin.",
     "readyAnnouncement": "Hazır. Piste çıkmak için klavyede veya kontrolcüde bir tuşa bas, tıkla ya da dokun.",
     "lightsOut": "Kalkış ışıkları söndü: hazır",

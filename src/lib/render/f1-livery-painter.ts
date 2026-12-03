@@ -2908,7 +2908,7 @@ function paintBrandingAndNumbers(
   livery: LiveryConfig,
   spec: LiveryVisualSpec
 ): void {
-  const kind = emblemKindFor(spec.pattern);
+  const kind = spec.neutralEmblem ? "volt" : emblemKindFor(spec.pattern);
   const isRetro = livery.category === "retro";
   const isSerif = spec.pattern === "retro78_pinstripe";
   const sp = spec.sponsors;

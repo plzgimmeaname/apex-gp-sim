@@ -499,7 +499,7 @@
     "carModelBy": "{car}：模型製作 <name>{maker}</name>",
     "carPhysicsBy": "{car}：物理製作 <name>{maker}</name>",
     "carRoleBy": "{car}：{role} <name>{maker}</name>",
-    "gameBy": "Apex GP Sim 開發者：<name>{maker}</name>",
+    "gameBy": "LibreCorsa 開發者：<name>{maker}</name>",
     "donateHint": "你隨時可透過賽道或車輛旁的「來源」按鈕贊助創作者。",
     "readyAnnouncement": "載入完成。按任意鍵、點擊或按下控制器按鈕即可進入賽道。",
     "lightsOut": "起跑燈熄滅：已就緒",
